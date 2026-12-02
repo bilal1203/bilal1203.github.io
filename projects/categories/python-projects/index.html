@@ -4,13 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Python Projects | Ahmad Bilal</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/images/favicon-32.png">
+    <meta name="description" content="Python projects by Ahmad Bilal: LangChain document processing and conversational AI chatbots.">
     <link rel="stylesheet" href="../../../assets/css/styles.css">
+    <link rel="stylesheet" href="../../../assets/css/mobile.css">
     <link rel="stylesheet" href="../../../assets/css/project-modal.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="../../../assets/vendor/aos/aos.css" />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Orbitron:wght@400;500;700;900&family=Passion+One:wght@400;700;900&family=Six+Caps&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"></noscript>
 </head>
 <body>
 
@@ -20,9 +24,9 @@
 
         <div class="navbar" id="navbar">
             <div class="hey">Hey!</div>
-            <div class="logo" tabindex="0">
+            <div class="logo">
                 <div class="logo-top">
-                    <img src="../../../assets/images/nav-avatar-1.png" alt="Ahmad Bilal" />
+                    <img src="../../../assets/images/nav-avatar-1.webp" alt="Ahmad Bilal" />
                 </div>
             </div>
             <div class="navbar-tabs" id="navbar-tabs">
@@ -46,7 +50,7 @@
                         <a href="../../../index.html#experience">&lt;/Experience&gt;</a>
                     </li>
                     <li class="navbar-tabs-li blogs" data-aos="fade-down" data-aos-delay="1500">
-                        <a href="../../../index.html#blogs">&lt;/Blogs&gt;</a>
+                        <a href="../../../index.html#blogs">&lt;/Posts&gt;</a>
                     </li>
                 </ul>
             </div>
@@ -61,7 +65,7 @@
     <!-- MOBILE HAMBURGER -->
     <div class="hamburger" id="hamburger">
         <div class="hamburgerbase">
-            <button id="hamburger-button" onclick="hamburgerMenu()">
+            <button id="hamburger-button" type="button" onclick="hamburgerMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mobiletogglemenu">
                 <span class="burger-bar" id="burger-bar1"></span>
                 <span class="burger-bar" id="burger-bar2"></span>
                 <span class="burger-bar" id="burger-bar3"></span>
@@ -94,7 +98,7 @@
                 <a href="../../../index.html#experience">&lt;/Experience&gt;</a>
             </li>
             <li class="mobile-navbar-tabs-li blogs" onclick="hidemenubyli()">
-                <a href="../../../index.html#blogs">&lt;/Blogs&gt;</a>
+                <a href="../../../index.html#blogs">&lt;/Posts&gt;</a>
             </li>
         </ul>
     </div>
@@ -103,14 +107,14 @@
     <div class="category-blob"></div>
 
     <!-- AVAILABLE FOR HIRE BADGE (bottom-left) -->
-    <a href="/cdn-cgi/l/email-protection#f5949d989491db979c999499db969d9a9d949bb59298949c99db969a98" class="open-to-work-banner" id="otw-banner">
+    <a href="mailto:ahmad.bilal.chohan@gmail.com" class="open-to-work-banner" id="otw-banner">
         <div class="pulse-dot"></div>
-        Available for Hire
+        Open to Remote Roles
     </a>
 
     <!-- THEME TOGGLE BUTTON (bottom-right) -->
-    <button id="theme-toggle-btn" onclick="visualmode()" title="Toggle light/dark mode">
-        <span id="theme-toggle-icon">☀️</span>
+    <button id="theme-toggle-btn" onclick="visualmode()" aria-label="Toggle dark and light theme">
+        <span id="theme-toggle-icon" aria-hidden="true">☀️</span>
     </button>
 
     <main class="category-main">
@@ -125,6 +129,55 @@
                     NLP applications, automation tools, and intelligent document processing systems
                 </p>
             </div>
+
+
+            <!-- FEATURED (copied from the home page; edit both together) -->
+            <h2 class="tech-stack-heading fp-heading" data-aos="fade-up">FEATURED</h2>
+            <div class="fp-list">
+          <!-- 1. SafeLift Vision -->
+          <article class="fp-card" data-modal="modal-safelift" data-aos="fade-up" aria-labelledby="fp-safelift-title">
+            <div class="fp-visual fp-graphic safelift-graphic" aria-hidden="true">
+              <span class="graphic-icon">🏗️</span>
+              <span class="graphic-text">Vision Warning</span>
+            </div>
+            <div class="fp-body">
+              <span class="fp-badge production">🟢 Live on site</span>
+              <p class="fp-client">Built for a multinational packaging manufacturer · Sole developer</p>
+              <h4 class="fp-title" id="fp-safelift-title">SafeLift Vision</h4>
+              <p class="fp-sub">Crane danger-zone warning system · Oct 2026</p>
+              <p class="fp-desc">A two-camera computer vision warning system that alarms when someone stands under a load carried by an overhead crane, without nuisance alarms during normal work.</p>
+              <ul class="fp-results">
+                <li><strong>9 days</strong> from first commit to live on-site operation</li>
+                <li>YOLO oriented-box model at <strong>0.98 held-out mAP50</strong>, trained on 833 frames auto-labelled with SAM 3 and reviewed by hand</li>
+                <li>TensorRT FP16 cut inference time by <strong>34%</strong></li>
+              </ul>
+              <div class="fp-tags"><span>Python</span><span>YOLO OBB</span><span>SAM 3</span><span>TensorRT</span><span>OpenCV</span><span>Modbus TCP</span></div>
+              <button type="button" class="fp-more" data-modal="modal-safelift" aria-haspopup="dialog">View details →</button>
+            </div>
+          </article>
+          <!-- 4. Digivyl platform -->
+          <article class="fp-card" data-modal="modal-digivyl" data-aos="fade-up" aria-labelledby="fp-digivyl-title">
+            <div class="fp-visual fp-graphic fp-logo" aria-hidden="true">
+              <img class="fp-logo-dark" src="../../../assets/images/digivyl-logo-dark.webp" alt="" width="600" height="600" loading="lazy" decoding="async" />
+              <img class="fp-logo-light" src="../../../assets/images/digivyl-logo-light.webp" alt="" width="600" height="600" loading="lazy" decoding="async" />
+            </div>
+            <div class="fp-body">
+              <span class="fp-badge freelance">🟣 Co-founder &amp; CTO</span>
+              <p class="fp-client">My own company · Sole developer of the whole stack</p>
+              <h4 class="fp-title" id="fp-digivyl-title">Digivyl platform</h4>
+              <p class="fp-sub">Digivyl LLC (US) · Aug 2026 - Present</p>
+              <p class="fp-desc">The company's whole technical stack for selling websites to US trade businesses: a market scoring pipeline, a sales and billing CRM, and a website template platform for personalised prospect demos.</p>
+              <ul class="fp-results">
+                <li>Ranked <strong>2,301</strong> US county and trade markets and produced a <strong>237,801</strong>-business prospect list</li>
+                <li>Tamper-resistant payments with PostgreSQL triggers, row-level security and least-privilege roles</li>
+                <li>Mobile page weight cut from <strong>15.3 MB to 4.0 MB</strong>, hero load from 6.1 s to 1.6 s</li>
+              </ul>
+              <div class="fp-tags"><span>Python</span><span>pandas</span><span>Playwright</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Vercel</span></div>
+              <button type="button" class="fp-more" data-modal="modal-digivyl" aria-haspopup="dialog">View details →</button>
+            </div>
+          </article>
+            </div>
+            <h2 class="tech-stack-heading fp-heading" data-aos="fade-up">MORE PROJECTS</h2>
 
             <!-- Project Cards Grid -->
             <div style="display: grid; gap: 40px; margin-bottom: 80px;">
@@ -142,7 +195,7 @@
                     <div style="width: 65%;">
                         <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff; margin-bottom: 10px;">🟣 FREELANCE</span>
                         <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Intelligent Document Processing with LangChain</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Freelance Projects | 2023 – Present</p>
+                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Freelance Projects | 2023 - Present</p>
                         <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
                             NLP applications using Hugging Face and LangChain for intelligent document processing. Implemented RAG pipelines for context-aware querying.
                         </p>
@@ -152,7 +205,7 @@
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Hugging Face</span>
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">RAG</span>
                         </div>
-                        <button style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
+                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
                     </div>
                 </div>
 
@@ -169,7 +222,7 @@
                     <div style="width: 65%;">
                         <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff; margin-bottom: 10px;">🟣 FREELANCE</span>
                         <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Conversational AI Chatbot Systems</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Freelance Projects | 2022 – Present</p>
+                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Freelance Projects | 2022 - Present</p>
                         <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
                             Built intelligent chatbot systems using LangChain and LLM APIs for various client applications. Deployed scalable solutions with FastAPI backends.
                         </p>
@@ -179,7 +232,7 @@
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">LLM APIs</span>
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">FastAPI</span>
                         </div>
-                        <button style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
+                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
                     </div>
                 </div>
 
@@ -198,14 +251,14 @@
 <!-- MODALS START -->
 
     <!-- MODAL 1: NLP Document Processing -->
-    <div id="modal-nlp" class="modal-overlay" onclick="closeModal('modal-nlp')">
+    <div id="modal-nlp" class="modal-overlay" role="dialog" aria-modal="true" onclick="closeModal('modal-nlp')">
         <div class="modal-content" onclick="event.stopPropagation()">
-            <div class="modal-close" onclick="closeModal('modal-nlp')"></div>
+            <button type="button" class="modal-close" aria-label="Close details" onclick="closeModal('modal-nlp')"></button>
             
             <div class="modal-header">
                 <span class="modal-badge freelance">🟣 FREELANCE</span>
                 <h2 class="modal-title">Intelligent Document Processing with LangChain</h2>
-                <p class="modal-subtitle">Freelance Projects | 2023 – Present</p>
+                <p class="modal-subtitle">Freelance Projects | 2023 - Present</p>
             </div>
 
             <div class="modal-body">
@@ -259,39 +312,22 @@
                     <li>Legal document analysis: Automated contract review and clause extraction</li>
                     <li>Research assistant: Semantic search across academic papers</li>
                     <li>Customer support: Automated FAQ responses from knowledge bases</li>
-                    <li>Reduced manual document review time by 70% for client workflows</li>
                     <li>Improved information retrieval accuracy with RAG over naive LLM prompting</li>
                 </ul>
             </div>
 
-            <div class="modal-footer">
-                <a href="PLACEHOLDER_NLP_GITHUB_LINK" class="modal-link" target="_blank">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                    </svg>
-                    GitHub Repository
-                </a>
-                <a href="PLACEHOLDER_NLP_DEMO_LINK" class="modal-link" target="_blank">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                    </svg>
-                    Demo
-                </a>
-            </div>
         </div>
     </div>
 
     <!-- MODAL 2: Conversational AI Chatbot -->
-    <div id="modal-chatbot" class="modal-overlay" onclick="closeModal('modal-chatbot')">
+    <div id="modal-chatbot" class="modal-overlay" role="dialog" aria-modal="true" onclick="closeModal('modal-chatbot')">
         <div class="modal-content" onclick="event.stopPropagation()">
-            <div class="modal-close" onclick="closeModal('modal-chatbot')"></div>
+            <button type="button" class="modal-close" aria-label="Close details" onclick="closeModal('modal-chatbot')"></button>
             
             <div class="modal-header">
                 <span class="modal-badge freelance">🟣 FREELANCE</span>
                 <h2 class="modal-title">Conversational AI Chatbot Systems</h2>
-                <p class="modal-subtitle">Freelance Projects | 2022 – Present</p>
+                <p class="modal-subtitle">Freelance Projects | 2022 - Present</p>
             </div>
 
             <div class="modal-body">
@@ -343,28 +379,18 @@
 
                 <h3 class="modal-section-title">Deployed Applications</h3>
                 <ul class="modal-list">
-                    <li>Customer support chatbot handling 500+ daily conversations</li>
                     <li>Sales assistant chatbot with product recommendation engine</li>
                     <li>Internal knowledge base chatbot for employee onboarding</li>
                     <li>Educational tutoring chatbot with personalized learning paths</li>
-                    <li>Achieved 85%+ user satisfaction across deployed systems</li>
                 </ul>
             </div>
 
-            <div class="modal-footer">
-                <a href="PLACEHOLDER_CHATBOT_GITHUB_LINK" class="modal-link" target="_blank">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                    </svg>
-                    GitHub Repository
-                </a>
-            </div>
         </div>
     </div>
 
-    <!-- FOOTER — exact match to main page -->
+    <!-- FOOTER, exact match to main page -->
     <footer id="footer">
-        <button id="backtotopbutton" onclick="scrolltoTopfunction()">
+        <button id="backtotopbutton" type="button" onclick="scrolltoTopfunction()" aria-label="Back to top">
             <article aria-label="Back to top">&#8592;BACK TO TOP</article>
         </button>
         <div class="footer-background">
@@ -393,7 +419,9 @@
                                 <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/>
                             </svg>
                         </a>
-                        <a href="/cdn-cgi/l/email-protection#18797075797c367a71747974367b7077707976587f75797174367b7775" target="_blank" aria-label="My Gmail">
+                        <a href="https://x.com/ABilal_chohan" target="_blank" rel="noopener" aria-label="X (Twitter) profile"><svg class="SocialHandle" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /></svg></a>
+
+                        <a href="mailto:ahmad.bilal.chohan@gmail.com" target="_blank" aria-label="My Gmail">
                             <svg id="GmailLogo" viewBox="0 0 512 512">
                                 <path d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z"/>
                             </svg>
@@ -402,7 +430,7 @@
                 </div>
 
                 <div class="footer-avatar-container">
-                    <img src="../../../assets/images/footer-avatar-ahmad.png" alt="animation-head" class="footer-avatar-img" id="footer-wala-avatar" />
+                    <img src="../../../assets/images/footer-avatar-ahmad.webp" alt="animation-head" class="footer-avatar-img" id="footer-wala-avatar" />
                     <div class="footer-avatar-face">
                         <div class="footer-avatar-eye footer-left-eye">
                             <div class="footer-pupil"></div>
@@ -414,16 +442,118 @@
                 </div>
 
                 <div class="footer-bottom">
-                    <article>Designed and Built by Ahmad Bilal (2024)</article>
+                    <article>Designed and Built by Ahmad Bilal (2024 - 2026)</article>
                 </div>
             </div>
         </div>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <!-- FEATURED PROJECT MODALS (copied from the home page) -->
+  <!-- MODAL: SafeLift Vision -->
+    <div id="modal-safelift" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-safelift-title">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close details"></button>
+        <div class="modal-header">
+          <span class="modal-badge production">🟢 Live on site</span>
+          <h2 class="modal-title" id="modal-safelift-title">SafeLift Vision</h2>
+          <p class="modal-subtitle">Crane danger-zone warning system · Totalogix, for a multinational packaging manufacturer · Oct 2026</p>
+        </div>
+        <div class="modal-body">
+          <p class="modal-description">
+            Workers guide a heavy roller while an overhead crane lifts it off a cart and carries it into a machine. Standing under a suspended load is dangerous, but people are meant to be close during hook-up and at the roller ends. SafeLift Vision tells these apart: it raises an alarm only when the crane is actually loaded and someone is inside the floor zone under the load. It is a warning aid; it never controls the crane.
+          </p>
+
+          <h3 class="modal-section-title">What I built</h3>
+          <ul class="modal-list">
+            <li>Sole developer and project lead, from requirements with the client to on-site commissioning</li>
+            <li>Data pipeline: SAM 3 auto-labelling, then hand review of 833 frames; a trial model pre-labelled the rest so review became correction only</li>
+            <li>Fine-tuned a YOLO oriented-box model (beam, roller, sling) alongside a pretrained person detector, both batched in one TensorRT FP16 call</li>
+            <li>Located the suspended load in 3D by crossing two cameras' bearings, with least-squares camera calibration (41-51 mm floor RMS error)</li>
+            <li>Load-state logic (lifted vs only attached, plus a set-down rule) that avoids nuisance alarms</li>
+            <li>Alarms through the plant PLC over Modbus TCP, with automatic reconnect</li>
+            <li>Offline Windows kiosk with autostart, crash and freeze recovery, evidence logging and a replay tool that runs the full pipeline on recorded video</li>
+          </ul>
+
+          <h3 class="modal-section-title">Results</h3>
+          <ul class="modal-list">
+            <li>Concept to live on-site operation in 9 days</li>
+            <li>Held-out mAP50 0.98 on the oriented-box model</li>
+            <li>TensorRT FP16: 29.9 ms vs 45.6 ms per detection call, about 34% faster</li>
+            <li>Replay test: 2 of 2 recorded lifts detected with 0 false "loaded" states</li>
+            <li>Live: 24-25 fps per camera; 5 live lifts verified with the client on go-live day</li>
+          </ul>
+
+          <h3 class="modal-section-title">Tech Stack</h3>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">Python</span>
+            <span class="modal-tech-tag">PyTorch</span>
+            <span class="modal-tech-tag">YOLO (OBB)</span>
+            <span class="modal-tech-tag">SAM 3</span>
+            <span class="modal-tech-tag">TensorRT</span>
+            <span class="modal-tech-tag">OpenCV</span>
+            <span class="modal-tech-tag">SciPy</span>
+            <span class="modal-tech-tag">Modbus TCP</span>
+            <span class="modal-tech-tag">pytest</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- MODAL: Digivyl platform -->
+    <div id="modal-digivyl" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-digivyl-title">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close details"></button>
+        <div class="modal-header">
+          <span class="modal-badge freelance">🟣 Co-founder &amp; CTO</span>
+          <h2 class="modal-title" id="modal-digivyl-title">Digivyl platform</h2>
+          <p class="modal-subtitle">Digivyl LLC (US) · Remote · Aug 2026 - Present</p>
+        </div>
+        <div class="modal-body">
+          <p class="modal-description">
+            Digivyl sells websites to US trade businesses. I built the whole technical stack: finding where to sell, running sales and billing, and showing each prospect a personalised website demo before they buy.
+          </p>
+
+          <h3 class="modal-section-title">Market scoring pipeline</h3>
+          <ul class="modal-list">
+            <li>Ranked 2,301 US county and trade markets by digital gap, affordability and growth, combining Census, BLS and BEA data with 516,000 businesses collected by a parallel browser-automation scraper</li>
+            <li>Produced a 237,801-business prospect list</li>
+            <li>Used statistical tests to find and correct sampling bias and population proxies in the model</li>
+          </ul>
+
+          <h3 class="modal-section-title">Sales and billing CRM</h3>
+          <ul class="modal-list">
+            <li>Call queues, Do-Not-Call compliance, proposals, invoices and a client portal</li>
+            <li>Tamper-resistant payments with PostgreSQL triggers, row-level security and least-privilege roles</li>
+            <li>Automated client site provisioning through the GitHub and Vercel APIs, gated on a confirmed deposit and safe to retry</li>
+          </ul>
+
+          <h3 class="modal-section-title">Website template platform</h3>
+          <ul class="modal-list">
+            <li>Four immutable, SHA-256-locked templates powering personalised prospect demos on wildcard subdomains</li>
+            <li>One-command export of sold sites as standalone projects</li>
+            <li>Cut mobile page weight from 15.3 MB to 4.0 MB and hero load time from 6.1 s to 1.6 s with deferred loading, WebCodecs and VMAF-tuned video</li>
+          </ul>
+
+          <h3 class="modal-section-title">Tech Stack</h3>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">Python</span>
+            <span class="modal-tech-tag">pandas</span>
+            <span class="modal-tech-tag">Playwright</span>
+            <span class="modal-tech-tag">Plotly</span>
+            <span class="modal-tech-tag">Next.js</span>
+            <span class="modal-tech-tag">React</span>
+            <span class="modal-tech-tag">TypeScript</span>
+            <span class="modal-tech-tag">PostgreSQL</span>
+            <span class="modal-tech-tag">Vercel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="../../../assets/js/project-modal.js"></script>
+    <script src="../../../assets/js/featured-projects.js"></script>
     <script src="../../../assets/js/category-shared.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="../../../assets/js/mobile.js"></script>
+    <script src="../../../assets/vendor/aos/aos.js"></script>
     <script>AOS.init();</script>
 
 </body>

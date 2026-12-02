@@ -4,13 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Full-Stack Engineering Projects | Ahmad Bilal</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/images/favicon-32.png">
+    <meta name="description" content="Full-stack projects by Ahmad Bilal: SafetyQuest safety induction platform, logistics web apps and e-commerce.">
     <link rel="stylesheet" href="../../../assets/css/styles.css">
+    <link rel="stylesheet" href="../../../assets/css/mobile.css">
     <link rel="stylesheet" href="../../../assets/css/project-modal.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="../../../assets/vendor/aos/aos.css" />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Orbitron:wght@400;500;700;900&family=Passion+One:wght@400;700;900&family=Six+Caps&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&display=swap"></noscript>
 </head>
 <body>
 
@@ -20,9 +24,9 @@
 
         <div class="navbar" id="navbar">
             <div class="hey">Hey!</div>
-            <div class="logo" tabindex="0">
+            <div class="logo">
                 <div class="logo-top">
-                    <img src="../../../assets/images/nav-avatar-1.png" alt="Ahmad Bilal" />
+                    <img src="../../../assets/images/nav-avatar-1.webp" alt="Ahmad Bilal" />
                 </div>
             </div>
             <div class="navbar-tabs" id="navbar-tabs">
@@ -46,7 +50,7 @@
                         <a href="../../../index.html#experience">&lt;/Experience&gt;</a>
                     </li>
                     <li class="navbar-tabs-li blogs" data-aos="fade-down" data-aos-delay="1500">
-                        <a href="../../../index.html#blogs">&lt;/Blogs&gt;</a>
+                        <a href="../../../index.html#blogs">&lt;/Posts&gt;</a>
                     </li>
                 </ul>
             </div>
@@ -61,7 +65,7 @@
     <!-- MOBILE HAMBURGER -->
     <div class="hamburger" id="hamburger">
         <div class="hamburgerbase">
-            <button id="hamburger-button" onclick="hamburgerMenu()">
+            <button id="hamburger-button" type="button" onclick="hamburgerMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mobiletogglemenu">
                 <span class="burger-bar" id="burger-bar1"></span>
                 <span class="burger-bar" id="burger-bar2"></span>
                 <span class="burger-bar" id="burger-bar3"></span>
@@ -94,7 +98,7 @@
                 <a href="../../../index.html#experience">&lt;/Experience&gt;</a>
             </li>
             <li class="mobile-navbar-tabs-li blogs" onclick="hidemenubyli()">
-                <a href="../../../index.html#blogs">&lt;/Blogs&gt;</a>
+                <a href="../../../index.html#blogs">&lt;/Posts&gt;</a>
             </li>
         </ul>
     </div>
@@ -103,14 +107,14 @@
     <div class="category-blob"></div>
 
     <!-- AVAILABLE FOR HIRE BADGE (bottom-left) -->
-    <a href="/cdn-cgi/l/email-protection#1f7e77727e7b317d76737e73317c7770777e715f78727e7673317c7072" class="open-to-work-banner" id="otw-banner">
+    <a href="mailto:ahmad.bilal.chohan@gmail.com" class="open-to-work-banner" id="otw-banner">
         <div class="pulse-dot"></div>
-        Available for Hire
+        Open to Remote Roles
     </a>
 
     <!-- THEME TOGGLE BUTTON (bottom-right) -->
-    <button id="theme-toggle-btn" onclick="visualmode()" title="Toggle light/dark mode">
-        <span id="theme-toggle-icon">☀️</span>
+    <button id="theme-toggle-btn" onclick="visualmode()" aria-label="Toggle dark and light theme">
+        <span id="theme-toggle-icon" aria-hidden="true">☀️</span>
     </button>
 
     <main class="category-main">
@@ -126,35 +130,108 @@
                 </p>
             </div>
 
+
+            <!-- FEATURED (copied from the home page; edit both together) -->
+            <h2 class="tech-stack-heading fp-heading" data-aos="fade-up">FEATURED</h2>
+            <div class="fp-list">
+          <!-- 2. Sentinel -->
+          <article class="fp-card" data-modal="modal-sentinel" data-aos="fade-up" aria-labelledby="fp-sentinel-title">
+            <div class="fp-visual fp-graphic sentinel-graphic" aria-hidden="true">
+              <span class="graphic-icon">⌚</span>
+              <span class="graphic-text">Lone Worker</span>
+            </div>
+            <div class="fp-body">
+              <span class="fp-badge production">🟢 In production</span>
+              <p class="fp-client">Built for a multinational packaging manufacturer · Sole developer</p>
+              <h4 class="fp-title" id="fp-sentinel-title">Sentinel</h4>
+              <p class="fp-sub">Lone-worker safety platform · May - Aug 2026</p>
+              <p class="fp-desc">Workers wear 4G smartwatches and a live supervisor dashboard shows vitals, GPS position, SOS, fall, geofence and clinical-threshold alerts. Built end to end, including a parser for the watches' proprietary TCP protocol.</p>
+              <ul class="fp-results">
+                <li>Eliminated <strong>100%</strong> of false "watch not worn" alarms in field data (72 of 72)</li>
+                <li>Server handled <strong>75x</strong> the target load at p95 latency under 15 ms</li>
+                <li><strong>800+</strong> automated tests running in CI</li>
+              </ul>
+              <div class="fp-tags"><span>Node.js</span><span>Socket.io</span><span>PostgreSQL</span><span>React</span><span>GitHub Actions</span></div>
+              <button type="button" class="fp-more" data-modal="modal-sentinel" aria-haspopup="dialog">View details →</button>
+            </div>
+          </article>
+          <!-- 5. SafetyQuest -->
+          <article class="fp-card" data-modal="modal-safetyquest" data-aos="fade-up" aria-labelledby="fp-safetyquest-title">
+            <div class="fp-visual fp-graphic lms-graphic" aria-hidden="true">
+              <span class="graphic-icon">🎮</span>
+              <span class="graphic-text">Safety Induction</span>
+            </div>
+            <div class="fp-body">
+              <span class="fp-badge production">🟢 Deployed on Azure</span>
+              <p class="fp-client">Built for a multinational packaging manufacturer · Main developer, two-person team</p>
+              <h4 class="fp-title" id="fp-safetyquest-title">SafetyQuest</h4>
+              <p class="fp-sub">Gamified safety induction platform · Oct 2025 - Aug 2026</p>
+              <p class="fp-desc">Runs safety inductions for new starters, contractors and visitors as short interactive lessons and mini-games, and assigns the right induction automatically by user type.</p>
+              <ul class="fp-results">
+                <li>Designed the database schema and role-based access control</li>
+                <li>Built all <strong>10</strong> mini-game editors, badges and automated account emails</li>
+                <li>Fixed an open-redirect vulnerability and a browser security flag on the production domain</li>
+              </ul>
+              <div class="fp-tags"><span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>Azure SQL</span><span>GitHub Actions</span></div>
+              <button type="button" class="fp-more" data-modal="modal-safetyquest" aria-haspopup="dialog">View details →</button>
+            </div>
+          </article>
+          <!-- 4. Digivyl platform -->
+          <article class="fp-card" data-modal="modal-digivyl" data-aos="fade-up" aria-labelledby="fp-digivyl-title">
+            <div class="fp-visual fp-graphic fp-logo" aria-hidden="true">
+              <img class="fp-logo-dark" src="../../../assets/images/digivyl-logo-dark.webp" alt="" width="600" height="600" loading="lazy" decoding="async" />
+              <img class="fp-logo-light" src="../../../assets/images/digivyl-logo-light.webp" alt="" width="600" height="600" loading="lazy" decoding="async" />
+            </div>
+            <div class="fp-body">
+              <span class="fp-badge freelance">🟣 Co-founder &amp; CTO</span>
+              <p class="fp-client">My own company · Sole developer of the whole stack</p>
+              <h4 class="fp-title" id="fp-digivyl-title">Digivyl platform</h4>
+              <p class="fp-sub">Digivyl LLC (US) · Aug 2026 - Present</p>
+              <p class="fp-desc">The company's whole technical stack for selling websites to US trade businesses: a market scoring pipeline, a sales and billing CRM, and a website template platform for personalised prospect demos.</p>
+              <ul class="fp-results">
+                <li>Ranked <strong>2,301</strong> US county and trade markets and produced a <strong>237,801</strong>-business prospect list</li>
+                <li>Tamper-resistant payments with PostgreSQL triggers, row-level security and least-privilege roles</li>
+                <li>Mobile page weight cut from <strong>15.3 MB to 4.0 MB</strong>, hero load from 6.1 s to 1.6 s</li>
+              </ul>
+              <div class="fp-tags"><span>Python</span><span>pandas</span><span>Playwright</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Vercel</span></div>
+              <button type="button" class="fp-more" data-modal="modal-digivyl" aria-haspopup="dialog">View details →</button>
+            </div>
+          </article>
+          <!-- 3. ZoneZero MR (with YouTube video, 4:5 portrait) -->
+          <article class="fp-card fp-card-video" data-modal="modal-zonezero" data-aos="fade-up" aria-labelledby="fp-zonezero-title">
+            <div class="fp-visual fp-video-wrap">
+              <!-- ZoneZero video link: set it in assets/js/featured-projects.js (VIDEO_LINKS) -->
+              <div class="video-facade" data-video="zonezero" data-title="ZoneZero MR demo video">
+                <img src="../../../assets/images/zonezero-poster-480.webp"
+                  srcset="../../../assets/images/zonezero-poster-480.webp 480w, ../../../assets/images/zonezero-poster-960.webp 960w"
+                  sizes="(max-width: 998px) 80vw, 300px"
+                  width="480" height="600" loading="lazy" decoding="async"
+                  alt="ZoneZero MR poster: headset view of virtual hands with wound effects next to a real-world photo of a trainee at the roller rig. Feel the risk. Not the injury." />
+                <button type="button" class="video-play" aria-label="Play ZoneZero MR demo video" hidden>
+                  <svg viewBox="0 0 68 48" aria-hidden="true"><path class="video-play-bg" d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6c-3 .7-4.6 3.2-5.4 6.1C.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.5c2.9-.8 4.6-3.3 5.4-6.2C67.9 35 68 24 68 24s-.1-11-1.5-16.3z"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="fp-body">
+              <span class="fp-badge production">🟢 Deployed</span>
+              <p class="fp-client">Built for a multinational packaging manufacturer · Sole developer</p>
+              <h4 class="fp-title" id="fp-zonezero-title">ZoneZero MR</h4>
+              <p class="fp-sub">Mixed-reality machine safety trainer · Jun - Sep 2026</p>
+              <p class="fp-desc">Trainees touch a real roller rig aligned to a virtual running machine. Reaching into a hazard zone triggers per-finger haptics, hand-tracked wounds and spatial audio, but only while the machine runs, which teaches lockout/tagout. Built after learning Unity from scratch.</p>
+              <ul class="fp-results">
+                <li>Sustained <strong>72 fps</strong> on Meta Quest 3</li>
+                <li>Rig mesh cut from <strong>44,456 to about 2,928</strong> triangles</li>
+                <li>Real rig aligned through QR tracking and persistent spatial anchors</li>
+              </ul>
+              <div class="fp-tags"><span>Unity</span><span>C#</span><span>Meta Quest 3</span><span>bHaptics</span><span>Blender</span></div>
+              <button type="button" class="fp-more" data-modal="modal-zonezero" aria-haspopup="dialog">View details →</button>
+            </div>
+          </article>
+            </div>
+            <h2 class="tech-stack-heading fp-heading" data-aos="fade-up">MORE PROJECTS</h2>
+
             <!-- Project Cards Grid -->
             <div style="display: grid; gap: 40px; margin-bottom: 80px;">
-
-                <!-- PROJECT 1: Safety Quest LMS -->
-                <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-lms')">
-                    
-                    <div style="width: 35%;">
-                        <div class="lms-graphic" style="width: 100%; aspect-ratio: 1; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-                            <span style="font-size: 6rem;">🎮</span>
-                            <span style="font-size: 2rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 2px;">Enterprise LMS</span>
-                        </div>
-                    </div>
-
-                    <div style="width: 65%;">
-                        <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #00ff88, #00cc6f); color: #000; margin-bottom: 10px;">🟢 PRODUCTION</span>
-                        <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Safety Quest - Gamified Learning Management System</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Totalogix SMC Pvt Ltd | Oct 2025 – Jan 2026</p>
-                        <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
-                            Architected enterprise LMS from scratch with 10 interactive game types. Complete admin portal with curriculum management. Serving 500+ users in production.
-                        </p>
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Next.js</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">React</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Azure SQL</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Azure</span>
-                        </div>
-                        <button style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
-                    </div>
-                </div>
 
                 <!-- PROJECT 2: Transportation Platforms -->
                 <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-transport')">
@@ -169,7 +246,7 @@
                     <div style="width: 65%;">
                         <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff; margin-bottom: 10px;">🟣 FREELANCE</span>
                         <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Transportation & Logistics Web Applications</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Freelance Clients | 2021 – 2025</p>
+                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Freelance Clients | 2021 - 2025</p>
                         <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
                             Built production Next.js/Strapi applications for transportation and logistics sectors. Custom booking systems and fleet management dashboards.
                         </p>
@@ -179,7 +256,7 @@
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">React</span>
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">PostgreSQL</span>
                         </div>
-                        <button style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
+                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
                     </div>
                 </div>
 
@@ -196,7 +273,7 @@
                     <div style="width: 65%;">
                         <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff; margin-bottom: 10px;">🟣 FREELANCE</span>
                         <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Ezifit E-commerce Platform</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Ezifit™ | Jan 2021 – Aug 2021</p>
+                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Ezifit™ | Jan 2021 - Aug 2021</p>
                         <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
                             Designed and developed responsive e-commerce website for activewear brand. Managed DARAZ store with analytics and content optimization.
                         </p>
@@ -206,7 +283,7 @@
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">E-commerce</span>
                             <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Analytics</span>
                         </div>
-                        <button style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
+                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
                     </div>
                 </div>
 
@@ -216,102 +293,16 @@
     </main>
 
 <!-- MODALS START -->
-    
-    <!-- MODAL 1: Safety Quest LMS -->
-    <div id="modal-lms" class="modal-overlay" onclick="closeModal('modal-lms')">
-        <div class="modal-content" onclick="event.stopPropagation()">
-            <div class="modal-close" onclick="closeModal('modal-lms')"></div>
-            
-            <div class="modal-header">
-                <span class="modal-badge production">🟢 PRODUCTION</span>
-                <h2 class="modal-title">Safety Quest - Gamified Learning Management System</h2>
-                <p class="modal-subtitle">Totalogix SMC Pvt Ltd | Oct 2025 – Jan 2026</p>
-            </div>
-
-            <div class="modal-body">
-                <div class="modal-image lms-graphic">
-                    <div class="modal-placeholder-graphic">
-                        <span class="graphic-icon">🎮</span>
-                        <span class="graphic-text">Enterprise LMS</span>
-                    </div>
-                </div>
-
-                <p class="modal-description">
-                    Architected and deployed an enterprise learning management system from scratch using Next.js and Azure SQL. Built 10 interactive game types (drag-drop, hotspot, MCQs, scenarios) to gamify safety training delivery. Designed complete admin portal with curriculum & user management, analytics dashboards, achievement and RBAC (Role-Based Access Control) systems. Currently serving 500+ users in production.
-                </p>
-
-                <h3 class="modal-section-title">Key Features & Architecture</h3>
-                <ul class="modal-list">
-                    <li>Full-stack pnpm monorepo architecture with modular game engine</li>
-                    <li>10 interactive game types: drag-drop, hotspot, MCQs, true/false, scenarios, matching, sequencing, fill-in-the-blank, simulation, and assessment modules</li>
-                    <li>Complete admin portal: curriculum builder, user/role management, analytics export, progress tracking</li>
-                    <li>Achievement system with badges, leaderboards, and completion certificates</li>
-                    <li>RBAC implementation with granular permissions (Admin, Manager, Instructor, Learner roles)</li>
-                    <li>Real-time progress tracking and detailed analytics dashboards</li>
-                    <li>Mobile-responsive design with PWA capabilities</li>
-                </ul>
-
-                <h3 class="modal-section-title">Technical Implementation</h3>
-                <ul class="modal-list">
-                    <li>Next.js 14 with App Router and Server Components for optimal performance</li>
-                    <li>Azure SQL Database with optimized schema for hierarchical learning content</li>
-                    <li>Custom game engine with reusable component library</li>
-                    <li>State management with Zustand for complex game interactions</li>
-                    <li>TypeScript for type-safe development</li>
-                    <li>Deployed on Azure App Service with auto-scaling configuration</li>
-                </ul>
-
-                <h3 class="modal-section-title">Tech Stack</h3>
-                <div class="modal-tech-stack">
-                    <span class="modal-tech-tag">Next.js 14</span>
-                    <span class="modal-tech-tag">React 18</span>
-                    <span class="modal-tech-tag">TypeScript</span>
-                    <span class="modal-tech-tag">Azure SQL</span>
-                    <span class="modal-tech-tag">Azure App Service</span>
-                    <span class="modal-tech-tag">Zustand</span>
-                    <span class="modal-tech-tag">Tailwind CSS</span>
-                    <span class="modal-tech-tag">Prisma ORM</span>
-                    <span class="modal-tech-tag">NextAuth.js</span>
-                    <span class="modal-tech-tag">pnpm</span>
-                </div>
-
-                <h3 class="modal-section-title">Impact & Results</h3>
-                <ul class="modal-list">
-                    <li>Successfully deployed serving 500+ active users across multiple departments</li>
-                    <li>Improved training completion rates by 40% through gamification</li>
-                    <li>Reduced training time by 25% compared to traditional classroom methods</li>
-                    <li>98% user satisfaction rating based on internal surveys</li>
-                    <li>Zero critical bugs in production over 3-month period</li>
-                </ul>
-            </div>
-
-            <div class="modal-footer">
-                <a href="PLACEHOLDER_LMS_GITHUB_LINK" class="modal-link" target="_blank">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                    </svg>
-                    GitHub Repository
-                </a>
-                <a href="PLACEHOLDER_LMS_LIVE_LINK" class="modal-link" target="_blank">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <polyline points="12 6 12 12 16 14"></polyline>
-                    </svg>
-                    Live Demo
-                </a>
-            </div>
-        </div>
-    </div>
 
     <!-- MODAL 2: Transportation Platforms (shortened for brevity - similar structure) -->
-    <div id="modal-transport" class="modal-overlay" onclick="closeModal('modal-transport')">
+    <div id="modal-transport" class="modal-overlay" role="dialog" aria-modal="true" onclick="closeModal('modal-transport')">
         <div class="modal-content" onclick="event.stopPropagation()">
-            <div class="modal-close" onclick="closeModal('modal-transport')"></div>
+            <button type="button" class="modal-close" aria-label="Close details" onclick="closeModal('modal-transport')"></button>
             
             <div class="modal-header">
                 <span class="modal-badge freelance">🟣 FREELANCE</span>
                 <h2 class="modal-title">Transportation & Logistics Web Applications</h2>
-                <p class="modal-subtitle">Freelance Clients | 2021 – 2025</p>
+                <p class="modal-subtitle">Freelance Clients | 2021 - 2025</p>
             </div>
 
             <div class="modal-body">
@@ -348,8 +339,6 @@
 
                 <h3 class="modal-section-title">Results</h3>
                 <ul class="modal-list">
-                    <li>Deployed scalable solutions serving 1000+ monthly bookings</li>
-                    <li>Improved booking conversion rates by 35% through UX optimization</li>
                     <li>Reduced client operational overhead with automated systems</li>
                 </ul>
             </div>
@@ -367,14 +356,14 @@
     </div>
 
     <!-- MODAL 3: Ezifit -->
-    <div id="modal-ezifit" class="modal-overlay" onclick="closeModal('modal-ezifit')">
+    <div id="modal-ezifit" class="modal-overlay" role="dialog" aria-modal="true" onclick="closeModal('modal-ezifit')">
         <div class="modal-content" onclick="event.stopPropagation()">
-            <div class="modal-close" onclick="closeModal('modal-ezifit')"></div>
+            <button type="button" class="modal-close" aria-label="Close details" onclick="closeModal('modal-ezifit')"></button>
             
             <div class="modal-header">
                 <span class="modal-badge freelance">🟣 FREELANCE</span>
                 <h2 class="modal-title">Ezifit E-commerce Platform</h2>
-                <p class="modal-subtitle">Ezifit™ | Jan 2021 – Aug 2021</p>
+                <p class="modal-subtitle">Ezifit™ | Jan 2021 - Aug 2021</p>
             </div>
 
             <div class="modal-body">
@@ -412,26 +401,15 @@
                 <ul class="modal-list">
                     <li>Successfully launched brand online presence with professional website</li>
                     <li>Managed DARAZ store generating consistent monthly sales</li>
-                    <li>Increased social media engagement by 60% through targeted campaigns</li>
                 </ul>
             </div>
 
-            <div class="modal-footer">
-                <a href="PLACEHOLDER_EZIFIT_LINK" class="modal-link" target="_blank">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                        <polyline points="15 3 21 3 21 9"></polyline>
-                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                    </svg>
-                    View Site
-                </a>
-            </div>
         </div>
     </div>
 
-    <!-- FOOTER — exact match to main page -->
+    <!-- FOOTER, exact match to main page -->
     <footer id="footer">
-        <button id="backtotopbutton" onclick="scrolltoTopfunction()">
+        <button id="backtotopbutton" type="button" onclick="scrolltoTopfunction()" aria-label="Back to top">
             <article aria-label="Back to top">&#8592;BACK TO TOP</article>
         </button>
         <div class="footer-background">
@@ -460,7 +438,9 @@
                                 <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/>
                             </svg>
                         </a>
-                        <a href="/cdn-cgi/l/email-protection#83e2ebeee2e7ade1eaefe2efade0ebecebe2edc3e4eee2eaefade0ecee" target="_blank" aria-label="My Gmail">
+                        <a href="https://x.com/ABilal_chohan" target="_blank" rel="noopener" aria-label="X (Twitter) profile"><svg class="SocialHandle" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /></svg></a>
+
+                        <a href="mailto:ahmad.bilal.chohan@gmail.com" target="_blank" aria-label="My Gmail">
                             <svg id="GmailLogo" viewBox="0 0 512 512">
                                 <path d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z"/>
                             </svg>
@@ -469,7 +449,7 @@
                 </div>
 
                 <div class="footer-avatar-container">
-                    <img src="../../../assets/images/footer-avatar-ahmad.png" alt="animation-head" class="footer-avatar-img" id="footer-wala-avatar" />
+                    <img src="../../../assets/images/footer-avatar-ahmad.webp" alt="animation-head" class="footer-avatar-img" id="footer-wala-avatar" />
                     <div class="footer-avatar-face">
                         <div class="footer-avatar-eye footer-left-eye">
                             <div class="footer-pupil"></div>
@@ -481,16 +461,194 @@
                 </div>
 
                 <div class="footer-bottom">
-                    <article>Designed and Built by Ahmad Bilal (2024)</article>
+                    <article>Designed and Built by Ahmad Bilal (2024 - 2026)</article>
                 </div>
             </div>
         </div>
     </footer>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <!-- FEATURED PROJECT MODALS (copied from the home page) -->
+  <!-- MODAL: Sentinel -->
+    <div id="modal-sentinel" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-sentinel-title">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close details"></button>
+        <div class="modal-header">
+          <span class="modal-badge production">🟢 In production</span>
+          <h2 class="modal-title" id="modal-sentinel-title">Sentinel</h2>
+          <p class="modal-subtitle">Lone-worker safety platform · Totalogix, for a multinational packaging manufacturer · May - Aug 2026</p>
+        </div>
+        <div class="modal-body">
+          <p class="modal-description">
+            Workers on their own in an industrial plant may fall or have a medical event with nobody nearby. Sentinel lets a supervisor see, in real time, whether each lone worker is safe: location, heart rate and other vitals, and any SOS or fall alarm, with the SOS call reaching whoever is on duty.
+          </p>
+
+          <h3 class="modal-section-title">What I built</h3>
+          <ul class="modal-list">
+            <li>Sole developer, end to end: a buffered TCP parser for the 4G smartwatches' proprietary protocol, including a firmware date format that differs from its own spec</li>
+            <li>Node.js server, REST API and Socket.io layer feeding a React dashboard with a live map, vitals trend charts and alerts</li>
+            <li>Rule-based alerts for SOS, falls, watch removed, geofence exits and clinical-threshold vitals</li>
+            <li>Shift-lead SOS routing that reprograms each watch's emergency number and only shows it as live once the watch confirms</li>
+            <li>Roles, an append-only audit trail, encrypted backups with a restore drill, health monitoring and CI</li>
+          </ul>
+
+          <h3 class="modal-section-title">Results</h3>
+          <ul class="modal-list">
+            <li>Eliminated 100% of false "watch not worn" alarms in field data (72 of 72) by cross-checking watch status against live heart-rate readings</li>
+            <li>Server handled 75x the target load at p95 latency under 15 ms</li>
+            <li>800+ automated tests running in CI</li>
+          </ul>
+
+          <h3 class="modal-section-title">Tech Stack</h3>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">Node.js</span>
+            <span class="modal-tech-tag">Express</span>
+            <span class="modal-tech-tag">Socket.io</span>
+            <span class="modal-tech-tag">PostgreSQL</span>
+            <span class="modal-tech-tag">React</span>
+            <span class="modal-tech-tag">Leaflet</span>
+            <span class="modal-tech-tag">Vitest</span>
+            <span class="modal-tech-tag">GitHub Actions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- MODAL: SafetyQuest -->
+    <div id="modal-safetyquest" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-safetyquest-title">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close details"></button>
+        <div class="modal-header">
+          <span class="modal-badge production">🟢 Deployed on Azure</span>
+          <h2 class="modal-title" id="modal-safetyquest-title">SafetyQuest</h2>
+          <p class="modal-subtitle">Gamified safety induction platform · Totalogix, for a multinational packaging manufacturer · Oct 2025 - Aug 2026</p>
+        </div>
+        <div class="modal-body">
+          <p class="modal-description">
+            Industrial sites have to induct every new employee, contractor and visitor on safety before they start work. SafetyQuest assigns the right induction automatically based on who the person is, delivers it as short interactive lessons and mini-games, records who passed what, and adds XP, levels, streaks and badges to motivate people to finish.
+          </p>
+
+          <h3 class="modal-section-title">What I built</h3>
+          <ul class="modal-list">
+            <li>Main developer in a two-person team</li>
+            <li>Designed the database schema and role-based access control (roles, permissions and user types)</li>
+            <li>Built all 10 mini-game editors: hotspot, drag-drop, matching, sequence, true/false, multiple choice, scenario, time-attack sorting, memory flip and photo swipe</li>
+            <li>Badges and achievements, standalone course assignments, and automated account emails (welcome, reset, forced first-login password change)</li>
+            <li>Deployed the pnpm monorepo to Azure App Service through GitHub Actions</li>
+            <li>Fixed an open-redirect vulnerability and a browser security flag on the production domain</li>
+          </ul>
+
+          <h3 class="modal-section-title">Tech Stack</h3>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">Next.js</span>
+            <span class="modal-tech-tag">React</span>
+            <span class="modal-tech-tag">TypeScript</span>
+            <span class="modal-tech-tag">Prisma</span>
+            <span class="modal-tech-tag">Azure SQL</span>
+            <span class="modal-tech-tag">Azure App Service</span>
+            <span class="modal-tech-tag">NextAuth</span>
+            <span class="modal-tech-tag">GitHub Actions</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- MODAL: Digivyl platform -->
+    <div id="modal-digivyl" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-digivyl-title">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close details"></button>
+        <div class="modal-header">
+          <span class="modal-badge freelance">🟣 Co-founder &amp; CTO</span>
+          <h2 class="modal-title" id="modal-digivyl-title">Digivyl platform</h2>
+          <p class="modal-subtitle">Digivyl LLC (US) · Remote · Aug 2026 - Present</p>
+        </div>
+        <div class="modal-body">
+          <p class="modal-description">
+            Digivyl sells websites to US trade businesses. I built the whole technical stack: finding where to sell, running sales and billing, and showing each prospect a personalised website demo before they buy.
+          </p>
+
+          <h3 class="modal-section-title">Market scoring pipeline</h3>
+          <ul class="modal-list">
+            <li>Ranked 2,301 US county and trade markets by digital gap, affordability and growth, combining Census, BLS and BEA data with 516,000 businesses collected by a parallel browser-automation scraper</li>
+            <li>Produced a 237,801-business prospect list</li>
+            <li>Used statistical tests to find and correct sampling bias and population proxies in the model</li>
+          </ul>
+
+          <h3 class="modal-section-title">Sales and billing CRM</h3>
+          <ul class="modal-list">
+            <li>Call queues, Do-Not-Call compliance, proposals, invoices and a client portal</li>
+            <li>Tamper-resistant payments with PostgreSQL triggers, row-level security and least-privilege roles</li>
+            <li>Automated client site provisioning through the GitHub and Vercel APIs, gated on a confirmed deposit and safe to retry</li>
+          </ul>
+
+          <h3 class="modal-section-title">Website template platform</h3>
+          <ul class="modal-list">
+            <li>Four immutable, SHA-256-locked templates powering personalised prospect demos on wildcard subdomains</li>
+            <li>One-command export of sold sites as standalone projects</li>
+            <li>Cut mobile page weight from 15.3 MB to 4.0 MB and hero load time from 6.1 s to 1.6 s with deferred loading, WebCodecs and VMAF-tuned video</li>
+          </ul>
+
+          <h3 class="modal-section-title">Tech Stack</h3>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">Python</span>
+            <span class="modal-tech-tag">pandas</span>
+            <span class="modal-tech-tag">Playwright</span>
+            <span class="modal-tech-tag">Plotly</span>
+            <span class="modal-tech-tag">Next.js</span>
+            <span class="modal-tech-tag">React</span>
+            <span class="modal-tech-tag">TypeScript</span>
+            <span class="modal-tech-tag">PostgreSQL</span>
+            <span class="modal-tech-tag">Vercel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- MODAL: ZoneZero MR -->
+    <div id="modal-zonezero" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-zonezero-title">
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close details"></button>
+        <div class="modal-header">
+          <span class="modal-badge production">🟢 Deployed</span>
+          <h2 class="modal-title" id="modal-zonezero-title">ZoneZero MR</h2>
+          <p class="modal-subtitle">Mixed-reality machine safety trainer · Totalogix, for a multinational packaging manufacturer · Jun - Sep 2026</p>
+        </div>
+        <div class="modal-body">
+          <p class="modal-description">
+            Crush and cut injuries on roller machines are hard to train for safely. ZoneZero MR gives trainees a real rig to touch, overlaid with a virtual running machine, so reaching into a danger zone gives immediate, realistic feedback without anyone being hurt. Hazards only fire while the machine runs, which teaches lockout/tagout.
+          </p>
+
+          <h3 class="modal-section-title">What I built</h3>
+          <ul class="modal-list">
+            <li>Sole developer of the Unity app for Meta Quest 3, built after learning Unity from scratch</li>
+            <li>Physical-virtual alignment through QR tracking and a persistent spatial anchor, recalibrated from on-site device feedback</li>
+            <li>Per-finger bHaptics glove pulses, hand-tracked wounds, particles, a damage vignette and spatial audio, gated by training mode and machine state</li>
+            <li>Distance-driven blend from passthrough to full VR as the trainee approaches the rig</li>
+            <li>Rig modelled in Blender to the physical machine's measurements; release signing, version stamping and APK archiving for remote support</li>
+          </ul>
+
+          <h3 class="modal-section-title">Results</h3>
+          <ul class="modal-list">
+            <li>Sustained 72 fps on Quest 3 with full content</li>
+            <li>Rig mesh cut from 44,456 to about 2,928 triangles</li>
+            <li>Fully offline: no server and no data collection</li>
+          </ul>
+
+          <h3 class="modal-section-title">Tech Stack</h3>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">Unity 6 (URP)</span>
+            <span class="modal-tech-tag">C#</span>
+            <span class="modal-tech-tag">OpenXR</span>
+            <span class="modal-tech-tag">Meta XR SDK</span>
+            <span class="modal-tech-tag">Meta Quest 3</span>
+            <span class="modal-tech-tag">bHaptics</span>
+            <span class="modal-tech-tag">Blender</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="../../../assets/js/project-modal.js"></script>
+    <script src="../../../assets/js/featured-projects.js"></script>
     <script src="../../../assets/js/category-shared.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="../../../assets/js/mobile.js"></script>
+    <script src="../../../assets/vendor/aos/aos.js"></script>
     <script>AOS.init();</script>
 
 </body>
