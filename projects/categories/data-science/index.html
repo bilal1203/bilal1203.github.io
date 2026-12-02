@@ -6,9 +6,9 @@
     <title>Data Science & Predictive Modeling | Ahmad Bilal</title>
     <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/images/favicon-32.png">
     <meta name="description" content="Data science projects by Ahmad Bilal: predictive maintenance with XGBoost and time-aware cross-validation.">
-    <link rel="stylesheet" href="../../../assets/css/styles.css">
-    <link rel="stylesheet" href="../../../assets/css/mobile.css">
-    <link rel="stylesheet" href="../../../assets/css/project-modal.css">
+    <link rel="stylesheet" href="../../../assets/css/styles.css?v=20261203d">
+    <link rel="stylesheet" href="../../../assets/css/mobile.css?v=20261203d">
+    <link rel="stylesheet" href="../../../assets/css/project-modal.css?v=20261203d">
     <link rel="stylesheet" href="../../../assets/vendor/aos/aos.css" />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -121,13 +121,12 @@
         <div style="width: 70%; margin: 0 auto;">
             
             <!-- Page Header -->
-            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
-                <h1 style="font-size: 4.5rem; font-weight: 700; background: linear-gradient(90deg, var(--static-heading-gradient-blue), var(--static-heading-gradient-pink)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 15px;">
-                    📊 Data Science & Predictive Modeling
-                </h1>
-                <p style="font-size: 2rem; color: var(--color-ddd-color);">
-                    Machine learning pipelines and predictive analytics systems for business intelligence
-                </p>
+            <div class="category-header" data-aos="fade-up">
+                <div class="section-heading">
+                    <h1 class="section-heading-article">&#60;/Data Science &amp; Predictive Modeling&#62;</h1>
+                    <p class="sectionHeadingP"></p>
+                </div>
+                <p class="category-intro">Machine learning pipelines and predictive analytics systems for business intelligence</p>
             </div>
 
 
@@ -158,43 +157,24 @@
             </div>
             <h2 class="tech-stack-heading fp-heading" data-aos="fade-up">MORE PROJECTS</h2>
 
-            <!-- Project Cards Grid -->
-            <div style="display: grid; gap: 40px; margin-bottom: 80px;">
-
-                <!-- PROJECT 1: Predictive Maintenance System -->
-                <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-pred-maintenance')">
-                    
-                    <div style="width: 35%;">
-                        <div class="pred-graphic" style="width: 100%; aspect-ratio: 1; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-                            <span style="font-size: 6rem;">📊</span>
-                            <span style="font-size: 2rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 2px;">Predictive Analytics</span>
-                        </div>
-                    </div>
-
-                    <div style="width: 65%;">
-                        <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #00ff88, #00cc6f); color: #000; margin-bottom: 10px;">🟢 PRODUCTION</span>
-                        <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Predictive Maintenance System</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Totalogix (SMC-Pvt) Ltd | Feb 2025 - Apr 2025</p>
-                        <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
-                            Built automated ETL pipeline with degradation-aware feature engineering. XGBoost reached 0.87 recall, 22% over baseline, with daily batch inference in production.
-                        </p>
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Python</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">XGBoost</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Pandas</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">PostgreSQL</span>
-                        </div>
-                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
-                    </div>
+            <!-- More projects: same card component as the home page -->
+            <div class="fp-list">
+              <article class="fp-card" data-modal="modal-pred-maintenance" data-aos="fade-up">
+                <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+                  <img src="../../../assets/images/predictive-maint-cover-480.webp"
+                    srcset="../../../assets/images/predictive-maint-cover-480.webp 480w, ../../../assets/images/predictive-maint-cover-960.webp 960w"
+                    sizes="(max-width: 768px) 86vw, 300px" style="--crop: 50% 30%;"
+                    width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
-
-                <!-- COMING SOON CARD -->
-                <div data-aos="fade-up" style="padding: 60px 40px; background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; text-align: center;">
-                    <span style="font-size: 6rem;">🚀</span>
-                    <h3 style="font-size: 2.8rem; color: var(--color-white); margin-top: 15px;">More Projects Coming Soon</h3>
-                    <p style="font-size: 1.7rem; color: var(--color-ddd-color); margin-top: 10px;">Additional data science and analytics projects will be added here</p>
+                <div class="fp-body">
+                  <span class="fp-badge" style="background: linear-gradient(135deg, #00ff88, #00cc6f); color: #000;">🟢 PRODUCTION</span>
+                  <h3 class="fp-title">Predictive Maintenance System</h3>
+                  <p class="fp-sub">Totalogix (SMC-Pvt) Ltd | Feb 2025 - Apr 2025</p>
+                  <p class="fp-desc">Built automated ETL pipeline with degradation-aware feature engineering. XGBoost reached 0.87 recall, 22% over baseline, with daily batch inference in production.</p>
+                  <div class="fp-tags"><span>Python</span><span>XGBoost</span><span>Pandas</span><span>PostgreSQL</span></div>
+                  <button type="button" class="fp-more" data-modal="modal-pred-maintenance" aria-haspopup="dialog">View details →</button>
                 </div>
-
+              </article>
             </div>
 
         </div>
@@ -212,11 +192,11 @@
             </div>
 
             <div class="modal-body">
-                <div class="modal-image pred-graphic">
-                    <div class="modal-placeholder-graphic">
-                        <span class="graphic-icon">📊</span>
-                        <span class="graphic-text">Predictive Analytics</span>
-                    </div>
+                <div class="modal-image modal-cover">
+                    <img src="../../../assets/images/predictive-maint-cover-480.webp"
+                      srcset="../../../assets/images/predictive-maint-cover-480.webp 480w, ../../../assets/images/predictive-maint-cover-960.webp 960w"
+                      sizes="(max-width: 768px) 92vw, 760px" style="--crop: 50% 30%;"
+                      width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
 
                 <p class="modal-description">
@@ -378,10 +358,10 @@
       </div>
     </div>
 
-    <script src="../../../assets/js/project-modal.js"></script>
-    <script src="../../../assets/js/featured-projects.js"></script>
-    <script src="../../../assets/js/category-shared.js"></script>
-  <script src="../../../assets/js/mobile.js"></script>
+    <script src="../../../assets/js/project-modal.js?v=20261203d"></script>
+    <script src="../../../assets/js/featured-projects.js?v=20261203d"></script>
+    <script src="../../../assets/js/category-shared.js?v=20261203d"></script>
+  <script src="../../../assets/js/mobile.js?v=20261203d"></script>
     <script src="../../../assets/vendor/aos/aos.js"></script>
     <script>AOS.init();</script>
 

@@ -4914,6 +4914,19 @@ a.letsTalkBtn {
 .sentinel-graphic { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
 .digivyl-graphic { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
 
+/* Project cover images (SafeLift Vision, Sentinel, SafetyQuest): fill the square visual box */
+.fp-cover {
+    overflow: hidden;
+    padding: 0;
+    background: #0b0b12;
+}
+.fp-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .fp-body {
     flex: 1;
     min-width: 0;
@@ -5841,4 +5854,46 @@ body.light-mode .education-certificate-box-name-div h3 {
     .mobile-degree-highlights-right { width: 100%; }
     .mobile-degree-highlights-left h3,
     .mobile-degree-highlights-right h3 { font-size: 15px; }
+}
+
+/* ==========================================================================
+   CATEGORY PAGES: same look as the home page
+   ========================================================================== */
+/* The purple glow sits behind the top of the page only (like the home hero),
+   instead of following the reader down every screen */
+.category-blob {
+    position: absolute;
+    height: 900px;
+}
+@media screen and (max-width: 998px) {
+    .category-blob { display: none; }
+}
+
+/* "Back to Portfolio" stays at the top of the page instead of riding over the cards */
+.back-to-portfolio-pill {
+    position: absolute;
+}
+
+/* Page title in the home page's </Section> heading style */
+.category-header {
+    margin-bottom: 30px;
+}
+.category-intro {
+    font-size: 1.9rem;
+    line-height: 1.7;
+    color: var(--color-ddd-color);
+    margin-top: 18px;
+    max-width: 760px;
+}
+
+/* Project cover images inside the detail popups (16:9 frame, cropped around each image's focus) */
+.modal-cover {
+    background: #0b0b12;
+}
+.modal-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: var(--crop, 50% 50%);
 }

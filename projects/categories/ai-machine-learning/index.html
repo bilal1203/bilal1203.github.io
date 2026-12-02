@@ -6,9 +6,9 @@
     <title>AI & Machine Learning Projects | Ahmad Bilal</title>
     <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/images/favicon-32.png">
     <meta name="description" content="AI and machine learning projects by Ahmad Bilal: industrial computer vision safety and LiDAR 3D object detection research.">
-    <link rel="stylesheet" href="../../../assets/css/styles.css">
-    <link rel="stylesheet" href="../../../assets/css/mobile.css">
-    <link rel="stylesheet" href="../../../assets/css/project-modal.css">
+    <link rel="stylesheet" href="../../../assets/css/styles.css?v=20261203d">
+    <link rel="stylesheet" href="../../../assets/css/mobile.css?v=20261203d">
+    <link rel="stylesheet" href="../../../assets/css/project-modal.css?v=20261203d">
     <link rel="stylesheet" href="../../../assets/vendor/aos/aos.css" />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -121,13 +121,12 @@
         <div style="width: 70%; margin: 0 auto;">
             
             <!-- Page Header -->
-            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
-                <h1 style="font-size: 4.5rem; font-weight: 700; background: linear-gradient(90deg, var(--static-heading-gradient-blue), var(--static-heading-gradient-pink)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 15px;">
-                    🤖 AI & Machine Learning Projects
-                </h1>
-                <p style="font-size: 2rem; color: var(--color-ddd-color);">
-                    Production-ready AI systems and research work in computer vision and deep learning
-                </p>
+            <div class="category-header" data-aos="fade-up">
+                <div class="section-heading">
+                    <h1 class="section-heading-article">&#60;/AI &amp; Machine Learning Projects&#62;</h1>
+                    <p class="sectionHeadingP"></p>
+                </div>
+                <p class="category-intro">Production-ready AI systems and research work in computer vision and deep learning</p>
             </div>
 
 
@@ -136,9 +135,11 @@
             <div class="fp-list">
           <!-- 1. SafeLift Vision -->
           <article class="fp-card" data-modal="modal-safelift" data-aos="fade-up" aria-labelledby="fp-safelift-title">
-            <div class="fp-visual fp-graphic safelift-graphic" aria-hidden="true">
-              <span class="graphic-icon">🏗️</span>
-              <span class="graphic-text">Vision Warning</span>
+            <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+              <img src="../../../assets/images/safelift-cover-480.webp"
+                srcset="../../../assets/images/safelift-cover-480.webp 480w, ../../../assets/images/safelift-cover-960.webp 960w"
+                sizes="(max-width: 768px) 86vw, 300px"
+                width="480" height="480" loading="lazy" decoding="async" alt="" />
             </div>
             <div class="fp-body">
               <span class="fp-badge production">🟢 Live on site</span>
@@ -158,89 +159,58 @@
             </div>
             <h2 class="tech-stack-heading fp-heading" data-aos="fade-up">MORE PROJECTS</h2>
 
-            <!-- Project Cards Grid -->
-            <div style="display: grid; gap: 40px; margin-bottom: 80px;">
-
-                <!-- PROJECT 1: Machine Safety Vision System -->
-                <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-cv-safety')">
-                    
-                    <div style="width: 35%;">
-                        <div class="cv-graphic" style="width: 100%; aspect-ratio: 1; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-                            <span style="font-size: 6rem;">🎯</span>
-                            <span style="font-size: 2rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 2px;">Computer Vision</span>
-                        </div>
-                    </div>
-
-                    <div style="width: 65%;">
-                        <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #00ff88, #00cc6f); color: #000; margin-bottom: 10px;">🟢 PRODUCTION</span>
-                        <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Machine Safety Vision System</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Totalogix (SMC-Pvt) Ltd | Jun 2025 - Aug 2025</p>
-                        <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
-                            Fine-tuned YOLOv8 for real-time human detection around industrial machinery. Integrated via Modbus to PLC for automated machine shutdown and safety alarms.
-                        </p>
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Python</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">PyTorch</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">YOLOv8</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Modbus</span>
-                        </div>
-                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
-                    </div>
+            <!-- More projects: same card component as the home page -->
+            <div class="fp-list">
+              <article class="fp-card" data-modal="modal-cv-safety" data-aos="fade-up">
+                <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+                  <img src="../../../assets/images/machine-safety-cover-480.webp"
+                    srcset="../../../assets/images/machine-safety-cover-480.webp 480w, ../../../assets/images/machine-safety-cover-960.webp 960w"
+                    sizes="(max-width: 768px) 86vw, 300px" style="--crop: 45% 55%;"
+                    width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
-
-                <!-- PROJECT 2: LIDAR 3D Object Detection -->
-                <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-lidar')">
-                    
-                    <div style="width: 35%;">
-                        <div class="lidar-graphic" style="width: 100%; aspect-ratio: 1; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-                            <span style="font-size: 6rem;">🧠</span>
-                            <span style="font-size: 2rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 2px;">Deep Learning</span>
-                        </div>
-                    </div>
-
-                    <div style="width: 65%;">
-                        <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #4facfe, #00f2fe); color: #000; margin-bottom: 10px;">🔵 RESEARCH</span>
-                        <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Real-time 3D Object Detection using LIDAR</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">UM-SJTU Joint Institute | Sep 2017 - Sep 2022</p>
-                        <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
-                            Master's thesis research developing CNN-based deep learning models for 3D point cloud processing and classification for autonomous vehicles.
-                        </p>
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Python</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">TensorFlow</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">PyTorch</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">CUDA</span>
-                        </div>
-                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
-                    </div>
+                <div class="fp-body">
+                  <span class="fp-badge" style="background: linear-gradient(135deg, #00ff88, #00cc6f); color: #000;">🟢 PRODUCTION</span>
+                  <h3 class="fp-title">Machine Safety Vision System</h3>
+                  <p class="fp-sub">Totalogix (SMC-Pvt) Ltd | Jun 2025 - Aug 2025</p>
+                  <p class="fp-desc">Fine-tuned YOLOv8 for real-time human detection around industrial machinery. Integrated via Modbus to PLC for automated machine shutdown and safety alarms.</p>
+                  <div class="fp-tags"><span>Python</span><span>PyTorch</span><span>YOLOv8</span><span>Modbus</span></div>
+                  <button type="button" class="fp-more" data-modal="modal-cv-safety" aria-haspopup="dialog">View details →</button>
                 </div>
+              </article>
 
-                <!-- PROJECT 3: Autonomous Vehicle Perception -->
-                <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-av')">
-                    
-                    <div style="width: 35%;">
-                        <div class="av-graphic" style="width: 100%; aspect-ratio: 1; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-                            <span style="font-size: 6rem;">🤖</span>
-                            <span style="font-size: 2rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 2px;">Autonomous Vehicles</span>
-                        </div>
-                    </div>
-
-                    <div style="width: 65%;">
-                        <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #ffd700, #ffed4e); color: #000; margin-bottom: 10px;">🟡 INTERNSHIP</span>
-                        <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Autonomous Vehicle Perception System</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">SUPERG.AI | Feb 2019 - May 2019</p>
-                        <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
-                            Contributed to autonomous vehicle development project. Worked on 3D object detection and tracking algorithms using LIDAR point cloud data.
-                        </p>
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Python</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">C++</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">LIDAR</span>
-                        </div>
-                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
-                    </div>
+              <article class="fp-card" data-modal="modal-lidar" data-aos="fade-up">
+                <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+                  <img src="../../../assets/images/lidar-research-cover-480.webp"
+                    srcset="../../../assets/images/lidar-research-cover-480.webp 480w, ../../../assets/images/lidar-research-cover-960.webp 960w"
+                    sizes="(max-width: 768px) 86vw, 300px" style="--crop: 50% 42%;"
+                    width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
+                <div class="fp-body">
+                  <span class="fp-badge" style="background: linear-gradient(135deg, #4facfe, #00f2fe); color: #000;">🔵 RESEARCH</span>
+                  <h3 class="fp-title">Real-time 3D Object Detection using LIDAR</h3>
+                  <p class="fp-sub">UM-SJTU Joint Institute | Sep 2017 - Sep 2022</p>
+                  <p class="fp-desc">Master's thesis research developing CNN-based deep learning models for 3D point cloud processing and classification for autonomous vehicles.</p>
+                  <div class="fp-tags"><span>Python</span><span>TensorFlow</span><span>PyTorch</span><span>CUDA</span></div>
+                  <button type="button" class="fp-more" data-modal="modal-lidar" aria-haspopup="dialog">View details →</button>
+                </div>
+              </article>
 
+              <article class="fp-card" data-modal="modal-av" data-aos="fade-up">
+                <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+                  <img src="../../../assets/images/av-perception-cover-480.webp"
+                    srcset="../../../assets/images/av-perception-cover-480.webp 480w, ../../../assets/images/av-perception-cover-960.webp 960w"
+                    sizes="(max-width: 768px) 86vw, 300px" style="--crop: 50% 48%;"
+                    width="480" height="480" loading="lazy" decoding="async" alt="" />
+                </div>
+                <div class="fp-body">
+                  <span class="fp-badge" style="background: linear-gradient(135deg, #ffd700, #ffed4e); color: #000;">🟡 INTERNSHIP</span>
+                  <h3 class="fp-title">Autonomous Vehicle Perception System</h3>
+                  <p class="fp-sub">SUPERG.AI | Feb 2019 - May 2019</p>
+                  <p class="fp-desc">Contributed to autonomous vehicle development project. Worked on 3D object detection and tracking algorithms using LIDAR point cloud data.</p>
+                  <div class="fp-tags"><span>Python</span><span>C++</span><span>LIDAR</span></div>
+                  <button type="button" class="fp-more" data-modal="modal-av" aria-haspopup="dialog">View details →</button>
+                </div>
+              </article>
             </div>
 
         </div>
@@ -260,11 +230,11 @@
             </div>
 
             <div class="modal-body">
-                <div class="modal-image cv-graphic">
-                    <div class="modal-placeholder-graphic">
-                        <span class="graphic-icon">🎯</span>
-                        <span class="graphic-text">Computer Vision</span>
-                    </div>
+                <div class="modal-image modal-cover">
+                    <img src="../../../assets/images/machine-safety-cover-480.webp"
+                      srcset="../../../assets/images/machine-safety-cover-480.webp 480w, ../../../assets/images/machine-safety-cover-960.webp 960w"
+                      sizes="(max-width: 768px) 92vw, 760px" style="--crop: 45% 55%;"
+                      width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
 
                 <p class="modal-description">
@@ -313,11 +283,11 @@
             </div>
 
             <div class="modal-body">
-                <div class="modal-image lidar-graphic">
-                    <div class="modal-placeholder-graphic">
-                        <span class="graphic-icon">🧠</span>
-                        <span class="graphic-text">Deep Learning Research</span>
-                    </div>
+                <div class="modal-image modal-cover">
+                    <img src="../../../assets/images/lidar-research-cover-480.webp"
+                      srcset="../../../assets/images/lidar-research-cover-480.webp 480w, ../../../assets/images/lidar-research-cover-960.webp 960w"
+                      sizes="(max-width: 768px) 92vw, 760px" style="--crop: 50% 42%;"
+                      width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
 
                 <p class="modal-description">
@@ -377,11 +347,11 @@
             </div>
 
             <div class="modal-body">
-                <div class="modal-image av-graphic">
-                    <div class="modal-placeholder-graphic">
-                        <span class="graphic-icon">🤖</span>
-                        <span class="graphic-text">Autonomous Vehicles</span>
-                    </div>
+                <div class="modal-image modal-cover">
+                    <img src="../../../assets/images/av-perception-cover-480.webp"
+                      srcset="../../../assets/images/av-perception-cover-480.webp 480w, ../../../assets/images/av-perception-cover-960.webp 960w"
+                      sizes="(max-width: 768px) 92vw, 760px" style="--crop: 50% 48%;"
+                      width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
 
                 <p class="modal-description">
@@ -553,10 +523,10 @@
       </div>
     </div>
 
-    <script src="../../../assets/js/project-modal.js"></script>
-    <script src="../../../assets/js/featured-projects.js"></script>
-    <script src="../../../assets/js/category-shared.js"></script>
-  <script src="../../../assets/js/mobile.js"></script>
+    <script src="../../../assets/js/project-modal.js?v=20261203d"></script>
+    <script src="../../../assets/js/featured-projects.js?v=20261203d"></script>
+    <script src="../../../assets/js/category-shared.js?v=20261203d"></script>
+  <script src="../../../assets/js/mobile.js?v=20261203d"></script>
     <script src="../../../assets/vendor/aos/aos.js"></script>
     <script>AOS.init();</script>
 

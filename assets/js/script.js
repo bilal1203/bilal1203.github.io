@@ -457,19 +457,32 @@ if (window.AOS) {
     return true;
   }
 
+  // Keep the address bar clean: no "#skills" etc. after jumping to a section
+  function clearHash() {
+    if (location.hash && history.replaceState) {
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+  }
+
+  // Every in-page link (nav bar, phone menu, "See featured projects") scrolls
+  // without changing the URL. The skip link keeps its normal focus behaviour.
   document.addEventListener("click", function (e) {
     var link = e.target.closest && e.target.closest('a[href^="#"]');
-    if (!link || !link.closest("nav, header, .mobiletogglemenu")) return;
+    if (!link || link.classList.contains("skip-link")) return;
     var id = link.getAttribute("href").slice(1);
     if (id && scrollToSection(id, true)) {
       e.preventDefault();
-      if (history.replaceState) history.replaceState(null, "", "#" + id);
+      clearHash();
     }
   });
 
-  // Arriving with a #section in the URL (for example from a category page)
+  // Arriving with a #section in the URL (for example "Back to Portfolio" on a
+  // category page): jump there, then drop the #section from the address bar
   window.addEventListener("load", function () {
     var id = location.hash.slice(1);
-    if (id) setTimeout(function () { scrollToSection(id, false); }, 50);
+    if (!id) return;
+    setTimeout(function () {
+      if (scrollToSection(id, false)) clearHash();
+    }, 50);
   });
 })();

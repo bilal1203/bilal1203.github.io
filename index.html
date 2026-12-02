@@ -54,10 +54,10 @@
   <!-- animations (AOS 3.0.0-beta.6, self-hosted, MIT) -->
   <link rel="stylesheet" href="assets/vendor/aos/aos.css" />
   <!-- stylesheets -->
-  <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/mobile.css">
-  <link rel="stylesheet" href="assets/css/project-modal.css" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="assets/css/project-modal.css"></noscript>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261203d">
+    <link rel="stylesheet" href="assets/css/mobile.css?v=20261203d">
+  <link rel="stylesheet" href="assets/css/project-modal.css?v=20261203d" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="assets/css/project-modal.css?v=20261203d"></noscript>
   <!-- google fonts (non-blocking, text shows in a fallback font until loaded) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -731,9 +731,11 @@
 
           <!-- 1. SafeLift Vision -->
           <article class="fp-card" data-modal="modal-safelift" data-aos="fade-up" aria-labelledby="fp-safelift-title">
-            <div class="fp-visual fp-graphic safelift-graphic" aria-hidden="true">
-              <span class="graphic-icon">🏗️</span>
-              <span class="graphic-text">Vision Warning</span>
+            <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+              <img src="assets/images/safelift-cover-480.webp"
+                srcset="assets/images/safelift-cover-480.webp 480w, assets/images/safelift-cover-960.webp 960w"
+                sizes="(max-width: 768px) 86vw, 300px"
+                width="480" height="480" loading="lazy" decoding="async" alt="" />
             </div>
             <div class="fp-body">
               <span class="fp-badge production">🟢 Live on site</span>
@@ -753,9 +755,11 @@
 
           <!-- 2. Sentinel -->
           <article class="fp-card" data-modal="modal-sentinel" data-aos="fade-up" aria-labelledby="fp-sentinel-title">
-            <div class="fp-visual fp-graphic sentinel-graphic" aria-hidden="true">
-              <span class="graphic-icon">⌚</span>
-              <span class="graphic-text">Lone Worker</span>
+            <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+              <img src="assets/images/sentinel-cover-480.webp"
+                srcset="assets/images/sentinel-cover-480.webp 480w, assets/images/sentinel-cover-960.webp 960w"
+                sizes="(max-width: 768px) 86vw, 300px"
+                width="480" height="480" loading="lazy" decoding="async" alt="" />
             </div>
             <div class="fp-body">
               <span class="fp-badge production">🟢 In production</span>
@@ -828,9 +832,11 @@
 
           <!-- 5. SafetyQuest -->
           <article class="fp-card" data-modal="modal-safetyquest" data-aos="fade-up" aria-labelledby="fp-safetyquest-title">
-            <div class="fp-visual fp-graphic lms-graphic" aria-hidden="true">
-              <span class="graphic-icon">🎮</span>
-              <span class="graphic-text">Safety Induction</span>
+            <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+              <img src="assets/images/safetyquest-cover-480.webp"
+                srcset="assets/images/safetyquest-cover-480.webp 480w, assets/images/safetyquest-cover-960.webp 960w"
+                sizes="(max-width: 768px) 86vw, 300px"
+                width="480" height="480" loading="lazy" decoding="async" alt="" />
             </div>
             <div class="fp-body">
               <span class="fp-badge production">🟢 Deployed on Azure</span>
@@ -1734,10 +1740,10 @@
   <!-- footer ends here -->
 
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/js/script.js"></script>
-  <script src="assets/js/project-modal.js"></script>
-  <script src="assets/js/featured-projects.js"></script>
-  <script src="assets/js/mobile.js"></script>
+  <script src="assets/js/script.js?v=20261203d"></script>
+  <script src="assets/js/project-modal.js?v=20261203d"></script>
+  <script src="assets/js/featured-projects.js?v=20261203d"></script>
+  <script src="assets/js/mobile.js?v=20261203d"></script>
   <script>
     function openUniversityURL1() {
       window.open("https://www.ji.sjtu.edu.cn/", "_blank", "noopener");

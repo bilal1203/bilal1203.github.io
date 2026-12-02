@@ -6,9 +6,9 @@
     <title>Full-Stack Engineering Projects | Ahmad Bilal</title>
     <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/images/favicon-32.png">
     <meta name="description" content="Full-stack projects by Ahmad Bilal: SafetyQuest safety induction platform, logistics web apps and e-commerce.">
-    <link rel="stylesheet" href="../../../assets/css/styles.css">
-    <link rel="stylesheet" href="../../../assets/css/mobile.css">
-    <link rel="stylesheet" href="../../../assets/css/project-modal.css">
+    <link rel="stylesheet" href="../../../assets/css/styles.css?v=20261203d">
+    <link rel="stylesheet" href="../../../assets/css/mobile.css?v=20261203d">
+    <link rel="stylesheet" href="../../../assets/css/project-modal.css?v=20261203d">
     <link rel="stylesheet" href="../../../assets/vendor/aos/aos.css" />
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -121,13 +121,12 @@
         <div style="width: 70%; margin: 0 auto;">
             
             <!-- Page Header -->
-            <div style="text-align: center; margin-bottom: 60px;" data-aos="fade-up">
-                <h1 style="font-size: 4.5rem; font-weight: 700; background: linear-gradient(90deg, var(--static-heading-gradient-blue), var(--static-heading-gradient-pink)); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 15px;">
-                    💻 Full-Stack Engineering Projects
-                </h1>
-                <p style="font-size: 2rem; color: var(--color-ddd-color);">
-                    Enterprise web applications and scalable full-stack systems
-                </p>
+            <div class="category-header" data-aos="fade-up">
+                <div class="section-heading">
+                    <h1 class="section-heading-article">&#60;/Full-Stack Engineering Projects&#62;</h1>
+                    <p class="sectionHeadingP"></p>
+                </div>
+                <p class="category-intro">Enterprise web applications and scalable full-stack systems</p>
             </div>
 
 
@@ -136,9 +135,11 @@
             <div class="fp-list">
           <!-- 2. Sentinel -->
           <article class="fp-card" data-modal="modal-sentinel" data-aos="fade-up" aria-labelledby="fp-sentinel-title">
-            <div class="fp-visual fp-graphic sentinel-graphic" aria-hidden="true">
-              <span class="graphic-icon">⌚</span>
-              <span class="graphic-text">Lone Worker</span>
+            <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+              <img src="../../../assets/images/sentinel-cover-480.webp"
+                srcset="../../../assets/images/sentinel-cover-480.webp 480w, ../../../assets/images/sentinel-cover-960.webp 960w"
+                sizes="(max-width: 768px) 86vw, 300px"
+                width="480" height="480" loading="lazy" decoding="async" alt="" />
             </div>
             <div class="fp-body">
               <span class="fp-badge production">🟢 In production</span>
@@ -157,9 +158,11 @@
           </article>
           <!-- 5. SafetyQuest -->
           <article class="fp-card" data-modal="modal-safetyquest" data-aos="fade-up" aria-labelledby="fp-safetyquest-title">
-            <div class="fp-visual fp-graphic lms-graphic" aria-hidden="true">
-              <span class="graphic-icon">🎮</span>
-              <span class="graphic-text">Safety Induction</span>
+            <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+              <img src="../../../assets/images/safetyquest-cover-480.webp"
+                srcset="../../../assets/images/safetyquest-cover-480.webp 480w, ../../../assets/images/safetyquest-cover-960.webp 960w"
+                sizes="(max-width: 768px) 86vw, 300px"
+                width="480" height="480" loading="lazy" decoding="async" alt="" />
             </div>
             <div class="fp-body">
               <span class="fp-badge production">🟢 Deployed on Azure</span>
@@ -230,63 +233,41 @@
             </div>
             <h2 class="tech-stack-heading fp-heading" data-aos="fade-up">MORE PROJECTS</h2>
 
-            <!-- Project Cards Grid -->
-            <div style="display: grid; gap: 40px; margin-bottom: 80px;">
-
-                <!-- PROJECT 2: Transportation Platforms -->
-                <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-transport')">
-                    
-                    <div style="width: 35%;">
-                        <div class="transport-graphic" style="width: 100%; aspect-ratio: 1; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-                            <span style="font-size: 6rem;">🚗</span>
-                            <span style="font-size: 2rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 2px;">Transportation</span>
-                        </div>
-                    </div>
-
-                    <div style="width: 65%;">
-                        <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff; margin-bottom: 10px;">🟣 FREELANCE</span>
-                        <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Transportation & Logistics Web Applications</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Freelance Clients | 2021 - 2025</p>
-                        <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
-                            Built production Next.js/Strapi applications for transportation and logistics sectors. Custom booking systems and fleet management dashboards.
-                        </p>
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Next.js</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Strapi</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">React</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">PostgreSQL</span>
-                        </div>
-                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
-                    </div>
+            <!-- More projects: same card component as the home page -->
+            <div class="fp-list">
+              <article class="fp-card" data-modal="modal-transport" data-aos="fade-up">
+                <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+                  <img src="../../../assets/images/transport-logistics-cover-480.webp"
+                    srcset="../../../assets/images/transport-logistics-cover-480.webp 480w, ../../../assets/images/transport-logistics-cover-960.webp 960w"
+                    sizes="(max-width: 768px) 86vw, 300px" style="--crop: 50% 45%;"
+                    width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
-
-                <!-- PROJECT 3: Ezifit E-commerce -->
-                <div class="featured-project-card" data-aos="fade-up" style="background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color)); border: 2px solid var(--tech-stack-box-border-color); border-radius: 20px; padding: 40px; display: flex; gap: 30px; align-items: center; cursor: pointer; transition: transform 0.3s;" onclick="openModal('modal-ezifit')">
-                    
-                    <div style="width: 35%;">
-                        <div class="ecom-graphic" style="width: 100%; aspect-ratio: 1; border-radius: 15px; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-                            <span style="font-size: 6rem;">🛒</span>
-                            <span style="font-size: 2rem; font-weight: 700; color: white; text-transform: uppercase; letter-spacing: 2px;">E-commerce</span>
-                        </div>
-                    </div>
-
-                    <div style="width: 65%;">
-                        <span style="display: inline-block; padding: 6px 14px; border-radius: 20px; font-size: 1.3rem; font-weight: 700; background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff; margin-bottom: 10px;">🟣 FREELANCE</span>
-                        <h2 style="font-size: 2.8rem; font-weight: 700; color: var(--color-white); margin-bottom: 10px;">Ezifit E-commerce Platform</h2>
-                        <p style="font-size: 1.6rem; color: var(--color-light-blue); font-style: italic; margin-bottom: 15px;">Ezifit™ | Jan 2021 - Aug 2021</p>
-                        <p style="font-size: 1.7rem; color: var(--color-ddd-color); line-height: 1.7; margin-bottom: 15px;">
-                            Designed and developed responsive e-commerce website for activewear brand. Managed DARAZ store with analytics and content optimization.
-                        </p>
-                        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">HTML/CSS</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">JavaScript</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">E-commerce</span>
-                            <span style="padding: 6px 12px; background: rgba(128, 0, 255, 0.2); border: 1px solid rgba(128, 0, 255, 0.4); border-radius: 6px; font-size: 1.3rem; color: var(--color-white);">Analytics</span>
-                        </div>
-                        <button type="button" style="margin-top: 20px; padding: 10px 20px; background: linear-gradient(135deg, #8000ff, #6000cc); color: white; border: none; border-radius: 8px; font-size: 1.5rem; font-weight: 600; cursor: pointer;">View Details →</button>
-                    </div>
+                <div class="fp-body">
+                  <span class="fp-badge" style="background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff;">🟣 FREELANCE</span>
+                  <h3 class="fp-title">Transportation & Logistics Web Applications</h3>
+                  <p class="fp-sub">Freelance Clients | 2021 - 2025</p>
+                  <p class="fp-desc">Built production Next.js/Strapi applications for transportation and logistics sectors. Custom booking systems and fleet management dashboards.</p>
+                  <div class="fp-tags"><span>Next.js</span><span>Strapi</span><span>React</span><span>PostgreSQL</span></div>
+                  <button type="button" class="fp-more" data-modal="modal-transport" aria-haspopup="dialog">View details →</button>
                 </div>
+              </article>
 
+              <article class="fp-card" data-modal="modal-ezifit" data-aos="fade-up">
+                <div class="fp-visual fp-graphic fp-cover" aria-hidden="true">
+                  <img src="../../../assets/images/ezifit-store-cover-480.webp"
+                    srcset="../../../assets/images/ezifit-store-cover-480.webp 480w, ../../../assets/images/ezifit-store-cover-960.webp 960w"
+                    sizes="(max-width: 768px) 86vw, 300px" style="--crop: 50% 55%;"
+                    width="480" height="480" loading="lazy" decoding="async" alt="" />
+                </div>
+                <div class="fp-body">
+                  <span class="fp-badge" style="background: linear-gradient(135deg, #a855f7, #ec4899); color: #fff;">🟣 FREELANCE</span>
+                  <h3 class="fp-title">Ezifit E-commerce Platform</h3>
+                  <p class="fp-sub">Ezifit™ | Jan 2021 - Aug 2021</p>
+                  <p class="fp-desc">Designed and developed responsive e-commerce website for activewear brand. Managed DARAZ store with analytics and content optimization.</p>
+                  <div class="fp-tags"><span>HTML/CSS</span><span>JavaScript</span><span>E-commerce</span><span>Analytics</span></div>
+                  <button type="button" class="fp-more" data-modal="modal-ezifit" aria-haspopup="dialog">View details →</button>
+                </div>
+              </article>
             </div>
 
         </div>
@@ -306,11 +287,11 @@
             </div>
 
             <div class="modal-body">
-                <div class="modal-image transport-graphic">
-                    <div class="modal-placeholder-graphic">
-                        <span class="graphic-icon">🚗</span>
-                        <span class="graphic-text">Transportation Tech</span>
-                    </div>
+                <div class="modal-image modal-cover">
+                    <img src="../../../assets/images/transport-logistics-cover-480.webp"
+                      srcset="../../../assets/images/transport-logistics-cover-480.webp 480w, ../../../assets/images/transport-logistics-cover-960.webp 960w"
+                      sizes="(max-width: 768px) 92vw, 760px" style="--crop: 50% 45%;"
+                      width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
 
                 <p class="modal-description">
@@ -367,11 +348,11 @@
             </div>
 
             <div class="modal-body">
-                <div class="modal-image ecom-graphic">
-                    <div class="modal-placeholder-graphic">
-                        <span class="graphic-icon">🛒</span>
-                        <span class="graphic-text">E-commerce</span>
-                    </div>
+                <div class="modal-image modal-cover">
+                    <img src="../../../assets/images/ezifit-store-cover-480.webp"
+                      srcset="../../../assets/images/ezifit-store-cover-480.webp 480w, ../../../assets/images/ezifit-store-cover-960.webp 960w"
+                      sizes="(max-width: 768px) 92vw, 760px" style="--crop: 50% 55%;"
+                      width="480" height="480" loading="lazy" decoding="async" alt="" />
                 </div>
 
                 <p class="modal-description">
@@ -644,10 +625,10 @@
       </div>
     </div>
 
-    <script src="../../../assets/js/project-modal.js"></script>
-    <script src="../../../assets/js/featured-projects.js"></script>
-    <script src="../../../assets/js/category-shared.js"></script>
-  <script src="../../../assets/js/mobile.js"></script>
+    <script src="../../../assets/js/project-modal.js?v=20261203d"></script>
+    <script src="../../../assets/js/featured-projects.js?v=20261203d"></script>
+    <script src="../../../assets/js/category-shared.js?v=20261203d"></script>
+  <script src="../../../assets/js/mobile.js?v=20261203d"></script>
     <script src="../../../assets/vendor/aos/aos.js"></script>
     <script>AOS.init();</script>
 
