@@ -23,7 +23,7 @@ if (cursorInner && cursorOuter) {
         );
     });
 
-    document.querySelectorAll("a, button, [onclick], .featured-project-card").forEach(function (el) {
+    document.querySelectorAll("a, button, [onclick], .featured-project-card, .fp-card").forEach(function (el) {
         el.addEventListener("mouseenter", function () {
             cursorInner.classList.add("hover");
             cursorOuter.classList.add("hover");

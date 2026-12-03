@@ -643,7 +643,7 @@ noscript {
     }
 }
 
-#work {
+.work-line {
     font-size: 6rem;
     font-weight: 700;
     width: fit-content;
@@ -654,7 +654,7 @@ noscript {
 
 }
 
-#work div {
+.work-line div {
     display: flex;
     margin: 0px 12px 0px 0px;
 }
@@ -3226,7 +3226,7 @@ footer {
     }
 
     #name,
-    #work {
+    .work-line {
         font-size: 5.5rem;
     }
 
@@ -3830,7 +3830,7 @@ footer {
 }
 
 /* ========================================
-   CATEGORY PAGE — DESKTOP NAVBAR LINKS
+   CATEGORY PAGE - DESKTOP NAVBAR LINKS
    ======================================== */
 .category-navbar-links {
     display: flex;
@@ -3868,7 +3868,7 @@ footer {
 }
 
 /* ========================================
-   CATEGORY PAGE — MOBILE MENU BACK LINK
+   CATEGORY PAGE - MOBILE MENU BACK LINK
    ======================================== */
 .mobile-back-link {
     color: var(--color-light-blue) !important;
@@ -3899,7 +3899,7 @@ footer {
 }
 
 /* ========================================
-   CATEGORY PAGE — AMBIENT BACKGROUND BLOB
+   CATEGORY PAGE - AMBIENT BACKGROUND BLOB
    (matches main page feel)
    ======================================== */
 .category-blob {
@@ -3939,7 +3939,7 @@ footer {
         font-size: 6rem;
     }
 
-    #work {
+    .work-line {
         font-size: 4.5rem;
     }
 
@@ -3966,7 +3966,7 @@ footer {
         font-size: 5rem;
     }
 
-    #work {
+    .work-line {
         font-size: 3.8rem;
     }
 
@@ -3977,13 +3977,13 @@ footer {
 }
 
 /* ============================================================
-   PORTFOLIO FIXES — Paste these rules at the END of styles.css
+   PORTFOLIO FIXES - Paste these rules at the END of styles.css
    They override the original rules via specificity/cascade.
    ============================================================ */
 
 
 /* ============================================================
-   FIX 1 — Hero CTA visible before About section on scroll
+   FIX 1 - Hero CTA visible before About section on scroll
    
    Root cause: On low-res screens the hero content is taller
    than the viewport. The user hasn't seen the CTA yet but
@@ -3995,7 +3995,7 @@ footer {
    ============================================================ */
 
 /* ============================================================
-   FIX 1 v3 — Hero fits in one viewport so CTA always visible
+   FIX 1 v3 - Hero fits in one viewport so CTA always visible
    ============================================================ */
 
 .landing-page-container {
@@ -4021,7 +4021,7 @@ footer {
 @media screen and (max-height: 900px) {
     #hello-friend { font-size: 3rem; }
     #name  { font-size: 7rem; }
-    #work  { font-size: 5rem; }
+    .work-line  { font-size: 5rem; }
     #info-para { font-size: 1.8rem; padding-top: 20px; line-height: 22px; }
     .contact-btn-div { padding-top: 28px; }
 }
@@ -4029,8 +4029,8 @@ footer {
 @media screen and (max-height: 780px) {
     #hello-friend { font-size: 2.8rem; }
     #name  { font-size: 6rem; }
-    #work  { font-size: 4.2rem; }
-    #work div { margin: 0 8px 0 0; }
+    .work-line  { font-size: 4.2rem; }
+    .work-line div { margin: 0 8px 0 0; }
     #info-para { font-size: 1.6rem; padding-top: 14px; line-height: 20px; }
     .contact-btn-div { padding-top: 18px; }
     .resume-btn { margin-top: 14px; }
@@ -4039,7 +4039,7 @@ footer {
 @media screen and (max-height: 680px) {
     #hello-friend { font-size: 2.4rem; }
     #name  { font-size: 5rem; }
-    #work  { font-size: 3.5rem; }
+    .work-line  { font-size: 3.5rem; }
     #info-para { font-size: 1.5rem; padding-top: 10px; line-height: 18px; }
     .contact-btn-div { padding-top: 12px; }
     .resume-btn { margin-top: 10px; }
@@ -4048,7 +4048,7 @@ footer {
 @media screen and (max-height: 580px) {
     #hello-friend { font-size: 2rem; }
     #name  { font-size: 4rem; }
-    #work  { font-size: 2.8rem; }
+    .work-line  { font-size: 2.8rem; }
     #info-para { font-size: 1.4rem; padding-top: 8px; line-height: 16px; width: 90%; }
     .contact-btn-div { padding-top: 8px; }
     .resume-btn { margin-top: 8px; }
@@ -4056,7 +4056,7 @@ footer {
 
 
 /* ============================================================
-   FIX 2 — Resume Button: Always-Expanded + New Hover Effect
+   FIX 2 - Resume Button: Always-Expanded + New Hover Effect
    Default state = full pill (icon + "Resume" text visible).
    Hover = subtle lift + purple glow (matches page theme).
    ============================================================ */
@@ -4081,7 +4081,7 @@ footer {
     /* Remove the grow-on-hover by fixing width */
 }
 
-/* Icon — always in compact left position */
+/* Icon - always in compact left position */
 .resume-btn .sign {
     width: 30%;
     display: flex;
@@ -4100,7 +4100,7 @@ footer {
     fill: white;
 }
 
-/* Text — always visible */
+/* Text - always visible */
 .resume-btn .text {
     position: static;     /* override absolute positioning */
     opacity: 1;
@@ -4114,11 +4114,11 @@ footer {
     transition: none;
 }
 
-/* New hover: subtle lift + stronger glow — no width change */
+/* New hover: subtle lift + stronger glow - no width change */
 .resume-btn:hover {
     transform: translateY(-3px);
     box-shadow: 0 8px 24px rgba(128, 0, 255, 0.55);
-    width: 140px;          /* keep fixed — no grow */
+    width: 140px;          /* keep fixed - no grow */
     border-radius: 40px;
 }
 
@@ -4141,11 +4141,11 @@ footer {
 
 
 /* ============================================================
-   FIX 3 — Skills: Dark/Light Mode Logo Visibility
+   FIX 3 - Skills: Dark/Light Mode Logo Visibility
    Uses the existing dark-mode-image / light-mode-image classes
    that are already on the <img> tags.
    The original CSS only targeted .tech-stack-logo not
-   .tech-stack-logo-compact — this fix covers both.
+   .tech-stack-logo-compact - this fix covers both.
    ============================================================ */
 
 /* --- COMPACT skill boxes (the ones actually used) --- */
@@ -4182,7 +4182,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
 
 
 /* ============================================================
-   FIX 4a — Project Cards: Remove Unwanted Underline
+   FIX 4a - Project Cards: Remove Unwanted Underline
    The underline comes from the <a> wrapping the card having
    text-decoration, or from h3 inside .project-category-name-div.
    ============================================================ */
@@ -4204,11 +4204,11 @@ body.light-mode .tech-stack-logo.light-mode-image {
 
 
 /* ============================================================
-   FIX 4b — Project Cards: Consistent Right-Click on Images
+   FIX 4b - Project Cards: Consistent Right-Click on Images
    CSS cannot fully control context menus, but we can ensure
    the image is NOT pointer-events:none and that the anchor
    wraps it correctly so the browser treats it as a link target.
-   The JS fix (in script.js) is what truly solves this —
+   The JS fix (in script.js) is what truly solves this -
    see the JS patch below this CSS file.
 
    Here we just make sure the image sits inside the link's
@@ -4229,13 +4229,13 @@ body.light-mode .tech-stack-logo.light-mode-image {
 
 
 /* ============================================================
-   FIX 5 FINAL — Timeline line: 
+   FIX 5 FINAL - Timeline line: 
    1. Hidden until Experience heading is in view
    2. Line starts exactly at the icon center (not above it)
    3. Date text made larger and readable
    ============================================================ */
 
-/* 1. Hide line by default — JS will reveal it */
+/* 1. Hide line by default - JS will reveal it */
 .experience-timeline-div::after {
     opacity: 0;
     transition: opacity 0.5s ease;
@@ -4253,7 +4253,13 @@ body.light-mode .tech-stack-logo.light-mode-image {
     opacity: 1;
 }
 
-/* 2. Date text — much larger and visible */
+/* The line grows from the top as you scroll down Experience (script.js sets --tl-progress) */
+.experience-timeline-div::after {
+    transform-origin: top center;
+    transform: scaleY(var(--tl-progress, 1));
+}
+
+/* 2. Date text - much larger and visible */
 .duration {
     font-size: 1.4rem !important;
     color: #aaa !important;
@@ -4291,7 +4297,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
 }
 
 /* ============================================================
-   FIX — About section text matches hero #info-para font size
+   FIX - About section text matches hero #info-para font size
    at every viewport height breakpoint
    ============================================================ */
 
@@ -4312,7 +4318,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
 }
 
 /* ============================================================
-   FIX — Skill logos bigger inside compact cards
+   FIX - Skill logos bigger inside compact cards
    ============================================================ */
 
 .tech-stack-box-compact {
@@ -4337,7 +4343,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
 }
 
 /* ============================================================
-   Avatar sticky v4 — fixes missing eyes
+   Avatar sticky v4 - fixes missing eyes
    Key fix: face div must use position:absolute with precise
    bottom offset tuned to the 120px avatar image proportions
    ============================================================ */
@@ -4354,7 +4360,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    /* NO overflow:hidden — that was clipping the eyes */
+    /* NO overflow:hidden - that was clipping the eyes */
 }
 
 .footer-avatar-sticky .footer-avatar-img {
@@ -4464,7 +4470,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     }
 }
 /* ============================================================
-   Experience Cards — Option A
+   Experience Cards - Option A
    Matches project/education card style:
    - Purple corner glow hover (::before/::after)
    - Gradient text on job title
@@ -4472,7 +4478,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
    - Card background matches tech-stack gradient
    ============================================================ */
 
-/* Wrapper for hover effect — mirrors .project-category-hover-effect */
+/* Wrapper for hover effect - mirrors .project-category-hover-effect */
 .container {
     position: relative;
 }
@@ -4482,7 +4488,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     display: none; /* remove the old arrow triangle pseudo-elements */
 }
 
-/* New hover glow wrapper — applied to .content */
+/* New hover glow wrapper - applied to .content */
 .content {
     background-image: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color));
     border: 2px solid var(--tech-stack-box-border-color);
@@ -4494,7 +4500,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Top accent line — purple to blue gradient */
+/* Top accent line - purple to blue gradient */
 .content::before {
     content: "";
     position: absolute;
@@ -4506,7 +4512,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     border-radius: 16px 16px 0 0;
 }
 
-/* Corner glow pseudo on .content — mirrors project cards */
+/* Corner glow pseudo on .content - mirrors project cards */
 .content::after {
     content: "";
     background-color: transparent;
@@ -4539,7 +4545,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     z-index: 1;
 }
 
-/* Job title — gradient text matching page headings */
+/* Job title - gradient text matching page headings */
 .content .jobtitle {
     font-size: 2.4rem;
     font-weight: 700;
@@ -4551,7 +4557,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     margin: 8px 0 6px;
 }
 
-/* Company name — lighter accent */
+/* Company name - lighter accent */
 .content .companyname {
     font-size: 1.8rem;
     font-weight: 600;
@@ -4599,7 +4605,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     padding-left: 0;
 }
 
-/* Relevance badge — keep existing styles, just refine */
+/* Relevance badge - keep existing styles, just refine */
 .relevance-badge {
     font-size: 1.1rem;
     padding: 4px 12px;
@@ -4610,7 +4616,7 @@ body.light-mode .tech-stack-logo.light-mode-image {
     display: inline-block;
 }
 
-/* Icon circle — match theme */
+/* Icon circle - match theme */
 .icon-container {
     background: linear-gradient(135deg, #8000ff, #6bc5f8);
     border: 2px solid transparent;
@@ -4628,4 +4634,1269 @@ body.light-mode .tech-stack-logo.light-mode-image {
 .left::before,
 .right::before {
     display: none;
+}
+
+
+/* ============================================================
+   2026 REFRESH: new components (featured projects, Resume/CV
+   buttons, YouTube facade, Writing & Posts) plus accessibility
+   helpers. Everything below reuses the existing palette tokens.
+   ============================================================ */
+
+/* ---------- Accessibility helpers ---------- */
+.visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 16px;
+    z-index: 100000;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: var(--color-purple);
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 16px;
+}
+
+/* Visible keyboard focus everywhere (mouse clicks stay clean) */
+a:focus-visible,
+button:focus-visible,
+label:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid var(--color-light-blue);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* Let visitors select and copy text (emails, project facts) */
+main p,
+main li,
+main h1, main h2, main h3, main h4,
+.modal-content p,
+.modal-content li,
+.modal-content h2,
+.modal-content h3 {
+    -webkit-user-select: text;
+    user-select: text;
+}
+
+main ::selection,
+.modal-content ::selection {
+    background-color: rgba(128, 0, 255, 0.35);
+}
+
+/* ---------- Hero additions ---------- */
+#info-para {
+    line-height: 1.5;
+}
+
+.location-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    font-family: 'Fira Code', monospace;
+    font-size: 1.6rem;
+    color: var(--color-light-blue);
+}
+
+.location-line .pulse-dot {
+    background-color: #00ff88;
+}
+
+.contact-btn-div {
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+}
+
+/* "Let's Talk" is now a real link instead of a button inside a link */
+a.letsTalkBtn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+/* ---------- Resume / CV download buttons ----------
+   Same gradient pill as the old Resume button.
+   Hover or keyboard focus swaps "Resume" to "1-page resume" and "CV" to "2-page CV".
+   On touch screens (no hover) the descriptive text shows all the time. */
+.doc-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.doc-btns-about {
+    margin-top: 25px;
+}
+
+.doc-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 45px;
+    padding: 0 20px 0 16px;
+    border-radius: 40px;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(82.3deg, rgba(150, 93, 233, 1) 10.8%, rgba(99, 88, 238, 1) 94.3%);
+    box-shadow: 0 4px 14px rgba(128, 0, 255, 0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.doc-btn-icon svg {
+    width: 17px;
+    display: block;
+    fill: #fff;
+}
+
+/* Both labels share one grid cell, so the pill never changes width (no layout shift) */
+.doc-btn-text {
+    display: grid;
+    font-size: 1.4rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.doc-btn-label,
+.doc-btn-hint {
+    grid-area: 1 / 1;
+    text-align: center;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.doc-btn-hint {
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+.doc-btn:hover,
+.doc-btn:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(128, 0, 255, 0.55);
+}
+
+.doc-btn:hover .doc-btn-label,
+.doc-btn:focus-visible .doc-btn-label {
+    opacity: 0;
+    transform: translateY(-6px);
+}
+
+.doc-btn:hover .doc-btn-hint,
+.doc-btn:focus-visible .doc-btn-hint {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.doc-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(128, 0, 255, 0.3);
+}
+
+@media (hover: none) {
+    .doc-btn-label { opacity: 0; }
+    .doc-btn-hint { opacity: 1; transform: none; }
+}
+
+/* ---------- Skill tiles without a logo file: monogram in the logo slot ---------- */
+.skill-mono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+    padding: 0 6px;
+    border-radius: 10px;
+    border: 1px solid rgba(128, 0, 255, 0.45);
+    font-family: 'Fira Code', monospace;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--color-light-blue);
+    background-color: rgba(128, 0, 255, 0.12);
+}
+
+@media screen and (max-width: 768px) {
+    .skill-mono {
+        min-width: 40px;
+        height: 40px;
+        font-size: 1.3rem;
+    }
+}
+
+/* ---------- Featured projects ---------- */
+.fp-heading {
+    margin-top: 50px;
+    font-size: 3.6rem;
+    height: auto;
+    padding: 10px 0;
+}
+
+.fp-list {
+    width: 100%;
+    display: grid;
+    gap: 40px;
+    margin: 40px 0 80px;
+}
+
+.fp-card {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    padding: 36px;
+    border-radius: 20px;
+    border: 2px solid var(--tech-stack-box-border-color);
+    background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color));
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.fp-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(128, 0, 255, 0.5);
+    box-shadow: 0 10px 30px rgba(128, 0, 255, 0.25);
+}
+
+.fp-visual {
+    flex: 0 0 32%;
+    max-width: 300px;
+}
+
+.fp-graphic {
+    aspect-ratio: 1;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.fp-graphic .graphic-icon {
+    font-size: 6rem;
+}
+
+.fp-graphic .graphic-text {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.safelift-graphic { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.sentinel-graphic { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+.digivyl-graphic { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
+
+/* Project cover images (SafeLift Vision, Sentinel, SafetyQuest): fill the square visual box */
+.fp-cover {
+    overflow: hidden;
+    padding: 0;
+    background: #0b0b12;
+}
+.fp-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fp-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.fp-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.fp-badge.production {
+    background: linear-gradient(135deg, #00ff88, #00cc6f);
+    color: #000;
+}
+
+.fp-badge.freelance {
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    color: #fff;
+}
+
+.fp-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--color-white);
+    margin-bottom: 6px;
+}
+
+.fp-sub {
+    font-size: 1.6rem;
+    color: var(--color-light-blue);
+    font-style: italic;
+    margin-bottom: 14px;
+}
+
+.fp-desc {
+    font-size: 1.7rem;
+    line-height: 1.7;
+    color: var(--color-ddd-color);
+    margin-bottom: 14px;
+}
+
+.fp-results {
+    list-style: none;
+    margin-bottom: 16px;
+}
+
+.fp-results li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 8px;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: var(--color-white);
+}
+
+.fp-results li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--color-light-blue);
+}
+
+.fp-results strong {
+    color: var(--color-light-blue);
+}
+
+.fp-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.fp-tags span {
+    padding: 6px 12px;
+    background: rgba(128, 0, 255, 0.2);
+    border: 1px solid rgba(128, 0, 255, 0.4);
+    border-radius: 6px;
+    font-size: 1.3rem;
+    color: var(--color-white);
+}
+
+.fp-more {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #8000ff, #6000cc);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.fp-more:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(128, 0, 255, 0.4);
+}
+
+/* ---------- YouTube facade (ZoneZero, 4:5 portrait) ---------- */
+.video-facade {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #0b0f1a;
+    box-shadow: 0 0 0 1px var(--tech-stack-box-border-color);
+    cursor: default;
+}
+
+.video-facade img,
+.video-facade iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    object-fit: cover;
+    display: block;
+}
+
+.video-facade.has-video {
+    cursor: pointer;
+}
+
+.video-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 72px;
+    height: 51px;
+    transform: translate(-50%, -50%);
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+}
+
+.video-play[hidden] {
+    display: none;
+}
+
+.video-play svg {
+    width: 100%;
+    height: 100%;
+}
+
+.video-play-bg {
+    fill: #212121;
+    fill-opacity: 0.85;
+    transition: fill 0.2s, fill-opacity 0.2s;
+}
+
+.video-facade:hover .video-play-bg,
+.video-play:focus-visible .video-play-bg {
+    fill: #f00;
+    fill-opacity: 1;
+}
+
+/* ---------- Modal close is now a real <button> ---------- */
+button.modal-close {
+    padding: 0;
+    font: inherit;
+    color: inherit;
+}
+
+/* ---------- Experience list helpers (replace old inline styles) ---------- */
+.role-list {
+    margin-top: 10px;
+    padding-left: 18px;
+    font-size: 1.6rem;
+    color: var(--color-white);
+}
+
+.role-list li {
+    margin-bottom: 6px;
+    line-height: 1.55;
+}
+
+.role-aside {
+    font-style: italic;
+    font-size: 1.5rem;
+}
+
+.role-note {
+    margin-top: 10px;
+    font-style: italic;
+    font-size: 1.5rem;
+    color: var(--color-white);
+}
+
+.see-projects-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-light-blue);
+    text-decoration: none;
+}
+
+.see-projects-link:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Writing & Posts ---------- */
+.posts-intro,
+.posts-follow {
+    text-align: center;
+    font-size: 1.9rem;
+    line-height: 1.7;
+    color: var(--color-ddd-color);
+    margin-top: 30px;
+}
+
+.posts-follow a {
+    color: var(--color-light-blue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.posts-follow a:hover {
+    text-decoration: underline;
+}
+
+.posts-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 640px));
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.post-card {
+    display: flex;
+    gap: 22px;
+    align-items: stretch;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid var(--tech-stack-box-border-color);
+    background: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color));
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(128, 0, 255, 0.5);
+    box-shadow: 0 10px 30px rgba(128, 0, 255, 0.25);
+}
+
+/* Placeholder card (no URL yet): not clickable */
+.post-card[aria-disabled="true"] {
+    pointer-events: none;
+}
+
+.post-thumb {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.post-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.post-kicker {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.3rem;
+    color: var(--color-light-blue);
+}
+
+.post-title {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--color-white);
+}
+
+.post-text {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: var(--color-ddd-color);
+}
+
+.post-cta {
+    margin-top: auto;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-light-blue);
+}
+
+.post-card[aria-disabled="true"] .post-cta {
+    color: var(--color-gray);
+    font-style: italic;
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 998px) {
+    .fp-card {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 26px;
+    }
+
+    .fp-visual {
+        flex: none;
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .fp-visual.fp-graphic {
+        max-width: none;
+        aspect-ratio: 16 / 7;
+    }
+
+    .fp-graphic .graphic-icon {
+        font-size: 4.5rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /* Hero buttons: let the row grow instead of the old fixed 140px height */
+    .contact-btn-div {
+        height: auto;
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .fp-heading {
+        font-size: 2.8rem;
+        letter-spacing: 3px;
+    }
+
+    .fp-title {
+        font-size: 2.6rem;
+    }
+
+    .post-card {
+        flex-direction: column;
+    }
+
+    .post-thumb {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        max-height: 220px;
+        object-position: top;
+    }
+}
+
+/* ---------- Respect reduced-motion preferences ---------- */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    #splash-screen {
+        display: none !important;
+    }
+}
+
+/* ---------- Pre-existing fix: the hero blob made desktop pages scroll sideways ---------- */
+.landing-page-container {
+    position: relative;
+    overflow-x: clip;
+}
+
+/* ---------- Light mode: darker accent so light-blue text stays readable on beige ---------- */
+body.light-mode .fp-sub,
+body.light-mode .fp-results strong,
+body.light-mode .fp-results li::before,
+body.light-mode .location-line,
+body.light-mode .post-kicker,
+body.light-mode .post-cta,
+body.light-mode .posts-follow a,
+body.light-mode .see-projects-link,
+body.light-mode .skill-mono,
+body.light-mode .modal-subtitle,
+body.light-mode .modal-section-title,
+body.light-mode .modal-list li::before {
+    color: #0a5f8f;
+}
+
+body.light-mode .location-line .pulse-dot {
+    background-color: #00a85a;
+}
+
+/* ---------- Modals sit above the floating badge, avatar and theme button ---------- */
+body .modal-overlay {
+    z-index: 100002;
+}
+
+/* ---------- Modal base state lives here too, because project-modal.css now loads without blocking ---------- */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* ---------- Phones: let the hero grow so the Resume / CV buttons are never clipped ---------- */
+@media screen and (max-width: 768px) {
+    .landing-page-container {
+        height: auto;
+        max-height: none;
+        min-height: calc(100vh - 115px);
+        padding: 30px 0 50px;
+    }
+
+    .text-content {
+        height: auto;
+        overflow: visible;
+    }
+}
+
+/* ---------- Phones: keep body text at a readable size (12px minimum) ---------- */
+@media screen and (max-width: 500px) {
+    .content ul,
+    .content .job-description,
+    .project-highlights li,
+    .role-list,
+    .role-note,
+    .post-text {
+        font-size: 1.8rem;
+    }
+}
+
+/* width/height attributes are set for layout stability; keep the natural ratio */
+.footer-avatar-img,
+.dp img,
+.university-logo-div img {
+    height: auto;
+}
+
+#nav-avatar {
+    width: auto;
+}
+
+/* ---------- Hero glow fades into the About section instead of stopping at a hard edge ---------- */
+.landing-page-container {
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
+.blob {
+    pointer-events: none;
+}
+
+/* ---------- Timeline icons: the gradient fills the whole circle (the transparent border left a thin ring) ---------- */
+.icon-container {
+    border: none;
+    background-origin: border-box;
+}
+
+/* ---------- Featured cards: who it was for and my role, shown above the title ---------- */
+.fp-client {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Fira Code', monospace;
+    font-size: 1.35rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    color: var(--color-light-blue);
+    margin: 2px 0 8px;
+}
+
+.fp-client::before {
+    content: "";
+    width: 18px;
+    height: 2px;
+    flex: none;
+    background: linear-gradient(90deg, #8000ff, #6bc5f8);
+}
+
+body.light-mode .fp-client {
+    color: #0a5f8f;
+}
+
+/* ---------- Phones: elements waiting for their scroll-in animation sit off to the side;
+   clip them so the page never grows wider than the screen (it made phones zoom out) ---------- */
+.main,
+.experience-section-container,
+.category-main {
+    overflow-x: clip;
+}
+
+@media screen and (max-width: 768px) {
+    /* Experience timeline: use more of the screen width */
+    .experience-section-div {
+        width: 92%;
+    }
+
+    /* Older category-page cards: stack image above text instead of squeezing side by side */
+    .category-main > div {
+        width: 90% !important;
+    }
+
+    .featured-project-card {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        padding: 24px !important;
+        gap: 20px !important;
+    }
+
+    .featured-project-card > div {
+        width: 100% !important;
+    }
+
+    .featured-project-card > div:first-child > div {
+        max-width: 260px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .container {
+        padding-left: 62px;
+        padding-right: 0;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    /* Timeline icon sits on the line at the left instead of being cut off at the right edge */
+    .left .icon-container,
+    .right .icon-container {
+        width: 46px;
+        height: 46px;
+        left: 10.5px;
+        right: auto;
+    }
+
+    .experience-icon {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+/* ---------- Digivyl card: real logo, dark version in dark mode and light version in light mode ---------- */
+.fp-logo {
+    overflow: hidden;
+    border: 1px solid var(--tech-stack-box-border-color);
+}
+
+.fp-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.fp-logo .fp-logo-light,
+body.light-mode .fp-logo .fp-logo-dark {
+    display: none;
+}
+
+body.light-mode .fp-logo .fp-logo-light {
+    display: block;
+}
+
+/* ---------- Skills: "what I do" capability chips above the tool tiles ---------- */
+.cap-chips {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0;
+    margin: 10px 0 50px;
+}
+
+.cap-chips li {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.5rem;
+    color: var(--color-white);
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(128, 0, 255, 0.5);
+    background: rgba(128, 0, 255, 0.12);
+}
+
+body.light-mode .cap-chips li {
+    color: #1a1a2e;
+    background: rgba(128, 0, 255, 0.08);
+}
+
+/* ============================================================
+   ONE HOVER EFFECT FOR EVERY CARD: short lift, purple border, soft purple glow.
+   The split purple outline stays only on the About photo (.dp) as the site's signature.
+   ============================================================ */
+.project-category-hover-effect::before,
+.project-category-hover-effect::after,
+.education-degree-box-hover-effect::before,
+.education-degree-box-hover-effect::after,
+.mobile-education-degree-box-hover-effect::before,
+.mobile-education-degree-box-hover-effect::after,
+.education-certificate-box-hover-effect::before,
+.education-certificate-box-hover-effect::after,
+.content::after {
+    display: none;
+}
+
+.tech-stack-box-compact,
+.project-category-box,
+.education-degree-box,
+.mobile-education-degree-box,
+.education-certificate-box,
+.content,
+.featured-project-card,
+.fp-card,
+.post-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.tech-stack-box-compact:hover,
+.project-category-hover-effect:hover .project-category-box,
+.project-category-hover-effect:focus-visible .project-category-box,
+.education-degree-box-hover-effect:hover .education-degree-box,
+.mobile-education-degree-box-hover-effect:hover .mobile-education-degree-box,
+.education-certificate-box-hover-effect:hover .education-certificate-box,
+.container:hover .content,
+.featured-project-card:hover,
+.fp-card:hover,
+.post-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(128, 0, 255, 0.5) !important;
+    box-shadow: 0 10px 30px rgba(128, 0, 255, 0.25);
+}
+
+/* Experience: the icon still lights up, but no longer grows */
+.container:hover .icon-container {
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tech-stack-box-compact:hover,
+    .project-category-hover-effect:hover .project-category-box,
+    .project-category-hover-effect:focus-visible .project-category-box,
+    .education-degree-box-hover-effect:hover .education-degree-box,
+    .mobile-education-degree-box-hover-effect:hover .mobile-education-degree-box,
+    .education-certificate-box-hover-effect:hover .education-certificate-box,
+    .container:hover .content,
+    .featured-project-card:hover,
+    .fp-card:hover,
+    .post-card:hover {
+        transform: none;
+    }
+}
+
+/* ============================================================
+   FOOTER BLEND: the last section fades into the footer colour, so there is no hard line.
+   Dark theme: page colour to near-black. Light theme: beige to a soft off-white footer.
+   ============================================================ */
+:root {
+    --footer-bg: #0b0b0b;
+}
+
+body.light-mode {
+    --footer-bg: #f8f5f1;
+}
+
+footer {
+    border-top: none;
+}
+
+.footer-background,
+.footer-bottom {
+    background-color: var(--footer-bg);
+}
+
+#blogs,
+.category-main {
+    background-image: linear-gradient(to bottom, transparent calc(100% - 320px), var(--footer-bg) 100%);
+    padding-bottom: 120px;
+}
+
+/* Light theme footer: dark text and icons on the off-white background, softer purple glow */
+body.light-mode .footer-blob {
+    opacity: 0.35;
+}
+
+body.light-mode .two-words {
+    color: #4a4a5a;
+}
+
+body.light-mode .footer-bottom article,
+body.light-mode .fa-copyright {
+    color: #5a5a66;
+}
+
+body.light-mode .social-media-container a {
+    border-color: #2a2a3a;
+}
+
+body.light-mode .SocialHandle,
+body.light-mode #GmailLogo {
+    fill: #1a1a2e;
+}
+
+body.light-mode .social-media-container a:hover .SocialHandle,
+body.light-mode .social-media-container a:hover #GmailLogo {
+    fill: #fff;
+}
+
+body.light-mode .getintouch-heading article {
+    background: linear-gradient(-45deg, #0a5f8f, #8000ff, #0a5f8f, #8000ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+/* ---------- Theme button: light circle behind the sun in dark mode, dark circle behind the moon in light mode ---------- */
+#theme-toggle-btn {
+    background: #f4f1ec;
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+body.light-mode #theme-toggle-btn {
+    background: #1a1a2e;
+    border-color: #2e2e48;
+    box-shadow: 0 4px 18px rgba(26, 26, 46, 0.3);
+}
+
+/* ---------- Closing line between the last section and the footer (same gradient as the title lines) ---------- */
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(420px, 60%);
+    height: 1px;
+    background-image: linear-gradient(90deg, var(--static-heading-gradient-blue), var(--static-heading-gradient-pink));
+    z-index: 5;
+}
+
+/* ---------- Phone menu: start the links below the menu bar, so "Home" can be tapped ---------- */
+.mobile-navbar-tabs-ul {
+    padding-top: 150px;
+}
+
+/* ---------- Experience "Project Highlights": neutral panel instead of the purple tint ---------- */
+.project-highlights {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--tech-stack-box-border-color);
+}
+
+body.light-mode .project-highlights {
+    background: rgba(0, 0, 0, 0.03);
+}
+
+body.light-mode .project-highlights strong,
+body.light-mode .companyname {
+    color: #0a5f8f;
+}
+
+/* ========================================
+   Education cards: same surface as the project and experience cards
+   ======================================== */
+.education-degree-box,
+.mobile-education-degree-box,
+.education-certificate-box {
+    background-image: linear-gradient(to bottom right, var(--tech-stack-box-first-color), var(--tech-stack-box-second-color));
+}
+.university-logo-div,
+.degree-content-header,
+.degree-content-body,
+.mobile-degree-content-header,
+.mobile-degree-content-body,
+.education-certificate-box-image-div,
+.education-certificate-box-name-div {
+    background: none;
+}
+/* The UM-SJTU logo has white lettering, so in light mode it sits on a navy plate */
+body.light-mode .university-logo-div img[src*="umji-logo"],
+body.light-mode .mobile-university-logo-div img[src*="umji-logo"] {
+    background: #00274c;
+    border-radius: 6px;
+    box-shadow: 0 0 0 10px #00274c;
+}
+body.light-mode .education-certificate-box-name-div h3 {
+    background-image: none;
+    -webkit-text-fill-color: #0a5f8f;
+    color: #0a5f8f;
+}
+
+/* Floating avatar beside the theme button: desktop only */
+@media screen and (max-width: 768px) {
+    .footer-avatar-sticky { display: none !important; }
+}
+
+/* ==========================================================================
+   PHONE AND TABLET PASS (max-width 768px). Desktop is untouched.
+   Readable text, tighter section spacing, slimmer nav, shorter skills grid.
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+    /* Base size: 45% made body text 13px and labels 9px */
+    html { font-size: 56.25%; }
+
+    /* Slimmer nav bar */
+    header { height: 76px; }
+    .navbar { height: 60px; }
+    .hamburger, #hamburger { height: 76px; }
+    .hamburgerbase { height: 60px; }
+    .hey { display: none; }
+
+    /* Floating extras that sat on top of content.
+       The hero already says "Pakistan · Open to remote". */
+    .open-to-work-banner,
+    #backtotopbutton { display: none !important; }
+
+    /* Hero: start right under the nav instead of a screen-height block */
+    .landing-page-container {
+        margin-top: 0;
+        min-height: auto;
+        padding: 28px 0 24px;
+    }
+
+    /* Hero type scales with the screen so the name never runs off the edge */
+    #hello-friend { font-size: clamp(20px, 6vw, 28px); height: auto; margin-bottom: 10px; }
+    #name { font-size: clamp(36px, 11.2vw, 58px); }
+    .work-line { font-size: clamp(27px, 8.2vw, 42px); }
+
+    /* One consistent gap above every section */
+    .about-section-container,
+    .skills-section-container,
+    .projects-section-container,
+    .education-section-container,
+    .experience-section-container,
+    .blogs-section-container { padding-top: 72px; }
+
+    /* Body copy */
+    .about-info p,
+    .fp-desc,
+    .post-text,
+    .content p { font-size: 16px; line-height: 1.6; }
+    .fp-bullets li,
+    .fp-card li,
+    .project-highlights li,
+    .role-list,
+    .role-list li,
+    .role-note,
+    .mobile-degree-highlights-left li,
+    .mobile-degree-highlights-right li { font-size: 15px; line-height: 1.55; }
+    .fp-client,
+    .fp-sub,
+    .location-line { font-size: 13px; }
+    .relevance-badge { font-size: 11px; }
+    .mobile-navbar-tabs-li { font-size: 20px; }
+
+    /* Skills: three compact tiles per row */
+    .tech-stack-wrapper-compact {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 28px;
+    }
+    .tech-stack-box-compact {
+        min-height: 88px;
+        padding: 12px 4px;
+    }
+    .tech-stack-logo-compact {
+        width: 36px;
+        height: 36px;
+        object-fit: contain;
+    }
+    .skill-name {
+        font-size: 12px;
+        line-height: 1.25;
+        text-align: center;
+        margin-top: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Experience highlights: name and description on one flowing line */
+    .project-highlights { padding: 12px 14px; }
+    .project-highlights > strong { font-size: 14px; margin-bottom: 6px; }
+    .project-highlights li strong {
+        display: inline;
+        font-size: inherit;
+        margin: 0;
+    }
+    .project-highlights li { margin-bottom: 10px; padding-left: 0; }
+
+    .project-highlights ul { padding-left: 0; margin-left: 0; }
+    .experience-section-div .content { padding: 22px 16px; }
+    .project-highlights { padding: 12px 12px; }
+
+    /* Big spaced-out headings: smaller and tighter so long ones fit */
+    .education-section-heading,
+    .tech-stack-heading {
+        font-size: clamp(20px, 6.2vw, 26px);
+        letter-spacing: 0.12em;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+    .tech-stack-subheading { font-size: 18px; letter-spacing: 0.14em; }
+
+    /* Education: stack the two narrow columns */
+    .mobile-degree-content-body {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .mobile-degree-highlights-left,
+    .mobile-degree-highlights-right { width: 100%; }
+    .mobile-degree-highlights-left h3,
+    .mobile-degree-highlights-right h3 { font-size: 15px; }
+}
+
+/* ==========================================================================
+   CATEGORY PAGES: same look as the home page
+   ========================================================================== */
+/* The purple glow sits behind the top of the page only (like the home hero),
+   instead of following the reader down every screen */
+.category-blob {
+    position: absolute;
+    height: 900px;
+    /* anchored inside the right edge: a box hanging past it would make the page scroll sideways */
+    right: 0;
+    width: min(600px, 45vw);
+}
+@media screen and (max-width: 998px) {
+    .category-blob { display: none; }
+}
+
+/* "Back to Portfolio" stays at the top of the page instead of riding over the cards */
+.back-to-portfolio-pill {
+    position: absolute;
+}
+
+/* Page title in the home page's </Section> heading style */
+.category-header {
+    margin-bottom: 30px;
+}
+.category-intro {
+    font-size: 1.9rem;
+    line-height: 1.7;
+    color: var(--color-ddd-color);
+    margin-top: 18px;
+    max-width: 760px;
+}
+
+/* Project cover images inside the detail popups (16:9 frame, cropped around each image's focus) */
+.modal-cover {
+    background: #0b0b12;
+}
+.modal-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: var(--crop, 50% 50%);
 }

@@ -1,11 +1,17 @@
 // ── SPLASH SCREEN ────────────────────────
+var prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 window.addEventListener("load", function () {
     var splash = document.getElementById("splash-screen");
-    if (splash) {
+    if (splash && prefersReducedMotion) {
+        splash.style.display = "none";
+        var heyNow = document.querySelector('.hey');
+        if (heyNow) heyNow.classList.add('popup');
+    } else if (splash) {
         // Pace variation: randomly toggle fast/normal to make rings breathe
         var paceTimer = null;
         function schedulePaceChange() {
-            var delay = 600 + Math.random() * 900; // 0.6s–1.5s
+            var delay = 600 + Math.random() * 900; // 0.6s-1.5s
             paceTimer = setTimeout(function () {
                 if (Math.random() > 0.45) {
                     splash.classList.add("pace-fast");
@@ -51,8 +57,10 @@ function visualmode() {
     icon.textContent = document.body.classList.contains("light-mode") ? "🌙" : "☀️";
   }
   
-  // Save preference to localStorage
-  localStorage.setItem("theme", document.body.classList.contains("light-mode") ? "light" : "dark");
+  // Save preference to localStorage (can throw in private mode)
+  try {
+    localStorage.setItem("theme", document.body.classList.contains("light-mode") ? "light" : "dark");
+  } catch (e) {}
 }
 
 function scrollToActiveMenuItem() {
@@ -73,9 +81,18 @@ function hamburgerMenu() {
   document.getElementById("burger-bar1").classList.toggle("hamburger-animation1");
   document.getElementById("burger-bar2").classList.toggle("hamburger-animation2");
   document.getElementById("burger-bar3").classList.toggle("hamburger-animation3");
-  if (mobileTogglemenu.classList.contains('show-toggle-menu')) {
+  var isOpen = mobileTogglemenu.classList.contains('show-toggle-menu');
+  setHamburgerState(isOpen);
+  if (isOpen) {
     scrollToActiveMenuItem();
+  }
 }
+
+function setHamburgerState(isOpen) {
+  var btn = document.getElementById("hamburger-button");
+  if (!btn) return;
+  btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  btn.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
 }
 // close mobile toggle menu by clicking on LI
 function hidemenubyli() {
@@ -84,6 +101,7 @@ function hidemenubyli() {
   document.getElementById("burger-bar1").classList.remove("hamburger-animation1");
   document.getElementById("burger-bar2").classList.remove("hamburger-animation2");
   document.getElementById("burger-bar3").classList.remove("hamburger-animation3");
+  setHamburgerState(false);
 }
 
 const sections = document.querySelectorAll('section');
@@ -206,15 +224,55 @@ window.addEventListener('mousemove', mouseMove);
 window.addEventListener('resize', windowResize);
 
 (function() {
-  const savedTheme = localStorage.getItem("theme");
+  var savedTheme = null;
+  try { savedTheme = localStorage.getItem("theme"); } catch (e) {}
   const icon = document.getElementById("theme-toggle-icon");
   if (savedTheme === "light") {
     document.body.classList.add("light-mode");
+    document.querySelectorAll(".needtobeinvert").forEach(function (el) { el.classList.add("invertapplied"); });
     if (icon) icon.textContent = "🌙";
   } else {
     if (icon) icon.textContent = "☀️";
   }
 })();
+
+// ── CUSTOM CURSOR ─────────────────────────
+// Listeners are attached once (the old version re-attached hover listeners on every mouse move).
+(function () {
+  var cursorInner = document.getElementById("cursor-inner");
+  var cursorOuter = document.getElementById("cursor-outer");
+  if (!cursorInner || !cursorOuter) return;
+  if (window.matchMedia && !window.matchMedia("(pointer: fine)").matches) return;
+
+  document.addEventListener("mousemove", function (e) {
+    cursorInner.style.left = e.clientX + "px";
+    cursorInner.style.top = e.clientY + "px";
+    cursorOuter.animate(
+      { left: e.clientX + "px", top: e.clientY + "px" },
+      { duration: 500, fill: "forwards" }
+    );
+  }, { passive: true });
+
+  var HOVER_TARGETS = "a, label, button, [data-modal]";
+  document.addEventListener("mouseover", function (e) {
+    if (e.target.closest && e.target.closest(HOVER_TARGETS)) {
+      cursorInner.classList.add("hover");
+      cursorOuter.classList.add("hover");
+    }
+  });
+  document.addEventListener("mouseout", function (e) {
+    if (e.target.closest && e.target.closest(HOVER_TARGETS)) {
+      cursorInner.classList.remove("hover");
+      cursorOuter.classList.remove("hover");
+    }
+  });
+})();
+
+// ── SCROLL ANIMATIONS (AOS) ───────────────
+if (window.AOS) {
+  AOS.init({ disable: prefersReducedMotion });
+}
+
 
 /* ============================================================
    ADD THIS CODE to the bottom of assets/js/script.js
@@ -253,6 +311,31 @@ window.addEventListener('resize', windowResize);
 })();
 
 /* ============================================================
+   Experience timeline line draws itself as you scroll down the section
+   (desktop centre line and the phone side line). Sets --tl-progress
+   (0 to 1) on .experience-timeline-div; styles.css scales the line by it.
+   With reduced motion the variable is never set, so the full line shows.
+   ============================================================ */
+(function () {
+    var tl = document.querySelector('.experience-timeline-div');
+    if (!tl || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var queued = false;
+    function drawLine() {
+        queued = false;
+        var r = tl.getBoundingClientRect();
+        if (!r.height) return;
+        var p = (window.innerHeight * 0.7 - r.top) / r.height;
+        tl.style.setProperty('--tl-progress', Math.max(0, Math.min(1, p)).toFixed(3));
+    }
+    function queue() {
+        if (!queued) { queued = true; requestAnimationFrame(drawLine); }
+    }
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    drawLine();
+})();
+
+/* ============================================================
    PASTE at bottom of assets/js/script.js
    (Remove any previous avatar sticky code first)
 
@@ -270,8 +353,8 @@ window.addEventListener('resize', windowResize);
     var stickyAvatar = document.createElement('div');
     stickyAvatar.classList.add('footer-avatar-sticky');
     stickyAvatar.innerHTML = [
-        '<img src="assets/images/footer-avatar-ahmad.png"',
-        '     alt="Ahmad" class="footer-avatar-img" />',
+        '<img src="assets/images/footer-avatar-ahmad.webp" width="440" height="400"',
+        '     alt="" class="footer-avatar-img" />',
         '<div class="footer-avatar-face">',
         '  <div class="footer-avatar-eye footer-left-eye">',
         '    <div class="footer-pupil" id="sticky-pupil-left"></div>',
@@ -289,7 +372,7 @@ window.addEventListener('resize', windowResize);
        Eye tracking: calculate direction FROM the avatar's eye center
        TOWARD the cursor, then move pupil in that direction.
        
-       Max pupil travel range (in px) — same as original
+       Max pupil travel range (in px) - same as original
     */
     var maxX = 5;
     var maxY = 4;
@@ -311,7 +394,7 @@ window.addEventListener('resize', windowResize);
         var distance = Math.sqrt(dx * dx + dy * dy);
         if (distance === 0) return;
 
-        /* Cap the travel — pupils shouldn't move more than maxX/maxY px */
+        /* Cap the travel - pupils shouldn't move more than maxX/maxY px */
         var px = (dx / distance) * Math.min(distance / 30, maxX);
         var py = (dy / distance) * Math.min(distance / 30, maxY);
 
@@ -334,4 +417,72 @@ window.addEventListener('resize', windowResize);
 
     window.addEventListener('scroll', checkDock, { passive: true });
     checkDock();
+})();
+// ── NAV LINKS: land every section title just below the floating nav bar ──
+// Plain #anchor jumps put most titles under the bar (and Skills too low), so we scroll ourselves.
+(function () {
+  var GAP = 30; // space between the bottom of the nav bar and the section title
+
+  function navBottom() {
+    var bars = document.querySelectorAll(".navbar, .hamburger-container, header");
+    var bottom = 0;
+    bars.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.height > 0 && r.top < 60 && r.bottom < window.innerHeight / 3) bottom = Math.max(bottom, r.bottom);
+    });
+    return bottom || 115;
+  }
+
+  // Position on the page, ignoring the scroll-in animation offset (AOS moves titles down before they appear)
+  function pageTop(el) {
+    var top = el.getBoundingClientRect().top + window.scrollY;
+    for (var node = el; node && node !== document.body; node = node.parentElement) {
+      var t = getComputedStyle(node).transform;
+      var m = t && t !== "none" && t.match(/matrix\(([^)]+)\)/);
+      if (m) top -= parseFloat(m[1].split(",")[5]) || 0;
+    }
+    return top;
+  }
+
+  function scrollToSection(id, smooth) {
+    var behavior = smooth && !prefersReducedMotion ? "smooth" : "auto";
+    if (id === "home") {
+      window.scrollTo({ top: 0, behavior: behavior });
+      return true;
+    }
+    var section = document.getElementById(id);
+    if (!section) return false;
+    var title = section.querySelector(".section-heading") || section;
+    window.scrollTo({ top: Math.max(0, pageTop(title) - navBottom() - GAP), behavior: behavior });
+    return true;
+  }
+
+  // Keep the address bar clean: no "#skills" etc. after jumping to a section
+  function clearHash() {
+    if (location.hash && history.replaceState) {
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+  }
+
+  // Every in-page link (nav bar, phone menu, "See featured projects") scrolls
+  // without changing the URL. The skip link keeps its normal focus behaviour.
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!link || link.classList.contains("skip-link")) return;
+    var id = link.getAttribute("href").slice(1);
+    if (id && scrollToSection(id, true)) {
+      e.preventDefault();
+      clearHash();
+    }
+  });
+
+  // Arriving with a #section in the URL (for example "Back to Portfolio" on a
+  // category page): jump there, then drop the #section from the address bar
+  window.addEventListener("load", function () {
+    var id = location.hash.slice(1);
+    if (!id) return;
+    setTimeout(function () {
+      if (scrollToSection(id, false)) clearHash();
+    }, 50);
+  });
 })();
