@@ -486,3 +486,77 @@ if (window.AOS) {
     }, 50);
   });
 })();
+
+/* ============================================================
+   HERO CODE CARD (desktop 1024px+): types the code in once,
+   after the page has loaded and the splash screen is gone.
+   Reduced motion or narrow screens: the full code shows at once.
+   ============================================================ */
+(function () {
+  var card = document.getElementById("hero-code");
+  if (!card) return;
+  var body = card.querySelector(".hero-code-body");
+  var lines = Array.prototype.slice.call(body.querySelectorAll(".ln"));
+  var cursor = document.createElement("span");
+  cursor.className = "hero-code-cursor";
+
+  var wide = window.matchMedia("(min-width: 1024px)").matches;
+  if (prefersReducedMotion || !wide || !lines.length) {
+    lines[lines.length - 1].appendChild(cursor);
+    card.classList.add("is-done");
+    return;
+  }
+
+  // Empty every line now (the splash covers the hero), remembering the text
+  var plan = lines.map(function (line) {
+    var nodes = [];
+    var walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      nodes.push({ node: walker.currentNode, text: walker.currentNode.nodeValue });
+    }
+    nodes.forEach(function (n) { n.node.nodeValue = ""; });
+    return { line: line, nodes: nodes };
+  });
+  card.classList.add("is-waiting");
+
+  var li = 0, ni = 0, ci = 0;
+  function step() {
+    var cur = plan[li];
+    cur.line.appendChild(cursor);
+    var n = cur.nodes[ni];
+    if (n && ci < n.text.length) {
+      ci++;
+      n.node.nodeValue = n.text.slice(0, ci);
+      var ch = n.text.charAt(ci - 1);
+      return setTimeout(step, ch === " " ? 10 : 16 + Math.random() * 20);
+    }
+    if (n) { ni++; ci = 0; return step(); }
+    // end of this line
+    li++; ni = 0; ci = 0;
+    if (li < plan.length) return setTimeout(step, 120);
+    card.classList.remove("is-typing");
+    card.classList.add("is-done"); // cursor stays, blinking at the end
+  }
+
+  var started = false;
+  function start() {
+    if (started) return;
+    started = true;
+    card.classList.remove("is-waiting");
+    card.classList.add("is-typing");
+    setTimeout(step, 450);
+  }
+
+  function afterLoad() {
+    var splash = document.getElementById("splash-screen");
+    var gone = function () { return !splash || splash.style.display === "none" || getComputedStyle(splash).display === "none"; };
+    if (gone()) return setTimeout(start, 300);
+    var mo = new MutationObserver(function () {
+      if (gone()) { mo.disconnect(); setTimeout(start, 300); }
+    });
+    mo.observe(splash, { attributes: true, attributeFilter: ["style", "class"] });
+    setTimeout(function () { mo.disconnect(); start(); }, 6000); // safety net
+  }
+  if (document.readyState === "complete") afterLoad();
+  else window.addEventListener("load", afterLoad);
+})();
