@@ -310,6 +310,9 @@
     }
     .fp-card.fp-card-video .fp-visual { height: 168px !important; }
     .fp-card .fp-video-wrap .video-facade { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; }
+    /* ZoneZero Short: once playing, the strip grows to the video's 4:5 portrait shape */
+    .fp-card .fp-video-wrap.is-playing { height: auto !important; aspect-ratio: 4 / 5 !important; }
+    .fp-card .fp-video-wrap .video-facade iframe { width: 100%; height: 100%; border: 0; display: block; }
     .fp-card .fp-video-wrap .video-facade img {
         width: 100% !important;
         height: 100% !important;

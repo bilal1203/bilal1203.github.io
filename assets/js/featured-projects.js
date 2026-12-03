@@ -10,7 +10,7 @@
 // While it is empty, the poster shows without a play button (on every page).
 // =====================================================================
 var VIDEO_LINKS = {
-  zonezero: ""
+  zonezero: "https://youtube.com/shorts/7kbRVKdW7T4"
 };
 
 // ── FEATURED PROJECTS: open details modal from card or button ──
@@ -56,6 +56,9 @@ document.querySelectorAll(".video-facade").forEach(function (facade) {
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
     facade.innerHTML = "";
     facade.appendChild(iframe);
+    // phones: the wide card strip grows to the video's portrait shape while it plays (mobile.css)
+    var box = facade.closest(".fp-visual");
+    if (box) box.classList.add("is-playing");
     iframe.focus();
   }
 

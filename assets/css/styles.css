@@ -5864,6 +5864,9 @@ body.light-mode .education-certificate-box-name-div h3 {
 .category-blob {
     position: absolute;
     height: 900px;
+    /* anchored inside the right edge: a box hanging past it would make the page scroll sideways */
+    right: 0;
+    width: min(600px, 45vw);
 }
 @media screen and (max-width: 998px) {
     .category-blob { display: none; }
